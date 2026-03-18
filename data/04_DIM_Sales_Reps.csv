@@ -1,0 +1,19 @@
+RepID,Rep_Name,Manager,Team,Region,Hire_Date,Quota_USD,Role
+REP-001,Rachel Torres,Sarah Mitchell,Growth,APAC,2022-05-03,1000000,Enterprise AE
+REP-002,Michael Johnson,Maria Santos,Enterprise West,LATAM,2022-06-26,"$750,000",Enterprise AE
+REP-003,Alexander Chavez,Maria Santos,Strategic,LATAM,2023-05-20,750000,Senior AE
+REP-004,Matthew Nguyen,James O'Brien,Enterprise West,North America - East,2021-01-17,750000,Senior AE
+REP-005,Jessica Carter,Sarah Mitchell,Growth,EMEA,2023-02-13,1000000,Account Executive
+REP-006,Justin Allen,Sarah Mitchell,Mid-Market,APAC,2020-11-13,500000,Account Executive
+REP-007,Michelle Kim,Sarah Mitchell,Strategic,EMEA,2022-10-01,1500000,SDR
+REP-008,Elizabeth Green,David Chen,Enterprise West,LATAM,2020-05-19,"$1,500,000",Account Executive
+REP-009,Anna Morgan,James O'Brien,Enterprise East,EMEA,2021-03-29,750000,Senior AE
+REP-010,Kevin Campbell,Maria Santos,Enterprise West,LATAM,2022-12-22,"$1,250,000",Enterprise AE
+REP-011,Katherine Johnson,Sarah Mitchell,Mid-Market,APAC,2021-05-07,1500000,Enterprise AE
+REP-012,Ashley Garcia,Maria Santos,Growth,North America - East,2022-03-01,1000000,SDR
+REP-013,Paul Brown,Maria Santos,Strategic,LATAM,2022-07-01,1250000,Account Executive
+REP-014,Katherine Harris,Maria Santos,Strategic Accounts,North America - East,2020-07-15,750000,Enterprise AE
+REP-015,Jonathan Morgan,Sarah Mitchell,Enterprise East,North America - West,2023-10-04,750000,Enterprise AE
+REP-016,Jason Wilson,David Chen,Strategic,APAC,2023-08-17,500000,Senior AE
+REP-017,Karen Brown,James O'Brien,Mid-Market,North America - East,2020-06-28,"$500,000",Account Executive
+REP-018,Steven Bailey,Sarah Mitchell,Strategic,North America - West,2021-06-13,1250000,SDR

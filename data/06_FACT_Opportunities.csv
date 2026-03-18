@@ -1,0 +1,274 @@
+OpportunityID,Opportunity_Name,AccountID,ContactID,RepID,CampaignID,Stage,Amount_USD,Product,Created_Date,Close_Date,Probability_Pct,Days_In_Current_Stage,Sales_Cycle_Days,Loss_Reason,Lead_Source,Next_Step,Forecast_Category
+OPP-0001,Atlas Logistics - Custom Solution,ACC-0080,CON-0284,REP-004,CMP-021,Negotiation,94862,Custom Solution,2023-12-05,,75,31,31,,Website,Technical review,Commit
+OPP-0002,Summit Health - Add-On: Analytics,ACC-0020,CON-0069,REP-012,CMP-004,Closed Won,74232,Add-On: Analytics,2023-08-08,2023-10-07,100,0,60,,LinkedIn Ads,POC setup,Closed
+OPP-0003,Stratos Analytics - Custom Solution,ACC-0115,CON-0403,REP-005,CMP-001,Discovery,"$14,790",Custom Solution,2024-12-17,,20,29,15,,Referral,Contract review,Pipeline
+OPP-0004,Peak Networks - Professional Suite,ACC-0003,CON-0011,REP-016,CMP-024,Negotiation,11759,Professional Suite,2023-08-29,,75,41,62,,Content Download,Schedule demo,Commit
+OPP-0005,Catalyst Ventures - Enterprise Platform,ACC-0017,CON-0061,REP-003,CMP-009,Closed Lost,"$94,214",Enterprise Platform,2023-07-09,2023-11-29,0,0,143,No decision made,Website,,Omitted
+OPP-0006,Amber Networks - Custom Solution,ACC-0021,CON-0072,REP-011,CMP-008,Proposal,29509,Custom Solution,2024-09-08,,50,20,38,,Referral,,Best Case
+OPP-0007,Orbit Corp - Enterprise Platform,ACC-0009,CON-0035,REP-008,CMP-008,negotiation,30262,Enterprise Platform,2024-11-01,,75,39,25,,Partner,Contract review,Commit
+OPP-0008,Prime Consulting - Starter Plan,ACC-0016,CON-0057,REP-003,CMP-005,Proposal,35790,Starter Plan,2024-05-07,,50,16,70,,Cold Outreach,,Best Case
+OPP-0009,Cipher Ventures - Enterprise Platform,ACC-0049,CON-0176,REP-006,CMP-024,Proposal,25035,Enterprise Platform,2023-08-29,,50,22,53,,Organic Search,,Best Case
+OPP-0010,Vertex Technologies - Professional Suite,ACC-0002,CON-0008,REP-017,CMP-004,Discovery,247337,Professional Suite,2024-06-05,,20,8,58,,Webinar,Executive meeting,Pipeline
+OPP-0011,Nexus Digital - Add-On: Analytics,ACC-0037,CON-0128,REP-008,CMP-022,Closed Lost,99880,Add-On: Analytics,2024-01-15,2024-02-25,0,0,41,Budget constraints,Trade Show,Executive meeting,Omitted
+OPP-0012,Cobalt AI - Growth Package,ACC-0056,CON-0202,REP-018,CMP-024,Closed Won,31431,Growth Package,2024-06-17,2024-09-30,100,0,105,,Webinar,Send proposal,Closed
+OPP-0013,Pulse Health - Professional Suite,ACC-0094,CON-0329,REP-001,CMP-029,Closed Won,5621,Professional Suite,2024-04-01,2024-05-17,100,0,46,,Content Download,,Closed
+OPP-0014,Iron Energy - Add-On: Integration,ACC-0078,CON-0277,REP-008,CMP-018,Negotiation,52746,Add-On: Integration,2024-02-24,,75,26,63,,LinkedIn Ads,Technical review,Commit
+OPP-0015,Cortex Labs - Professional Suite,ACC-0011,CON-0040,REP-012,CMP-003,Closed Won,19332,Professional Suite,2023-12-11,2024-03-06,100,0,86,,Organic Search,Contract review,Closed
+OPP-0016,Orbit Innovations - Add-On: Integration,ACC-0035,CON-0118,REP-002,CMP-014,Closed Won,22591,Add-On: Integration,2024-07-08,2024-08-22,100,0,45,,Content Download,Technical review,Closed
+OPP-0017,Iron AI - Enterprise Platform,ACC-0095,CON-0333,REP-015,CMP-019,Prospecting,108158,Enterprise Platform,2024-03-13,,10,30,38,,LinkedIn Ads,Reference call,Pipeline
+OPP-0018,Phoenix AI - Professional Suite,ACC-0038,CON-0129,REP-010,CMP-014,Proposal,58025,Professional Suite,2023-07-20,,50,1,16,,Paid Search,Executive meeting,Best Case
+OPP-0019,Slate Enterprises - Growth Package,ACC-0090,CON-0315,REP-005,CMP-002,Discovery,26624,Growth Package,2024-01-12,,20,18,72,,Referral,Technical review,Pipeline
+OPP-0020,Summit Health - Growth Package,ACC-0020,CON-0069,REP-006,CMP-001,Closed Lost,449328,Growth Package,2024-02-26,2024-06-17,0,0,112,Internal solution preferred,Cold Outreach,,Omitted
+OPP-0021,Velocity Solutions - Enterprise Platform,ACC-0031,CON-0108,REP-003,CMP-003,Discovery,362018,Enterprise Platform,2025-01-27,,20,11,36,,Webinar,Technical review,Pipeline
+OPP-0022,Phoenix Dynamics - Professional Suite,ACC-0019,CON-0067,REP-010,CMP-007,Closed Won,20484,Professional Suite,2024-08-30,2025-01-10,100,0,133,,Website,Contract review,Closed
+OPP-0023,Summit Consulting - Professional Suite,ACC-0028,CON-0093,REP-005,CMP-030,Closed Won,8643,Professional Suite,2024-01-26,2024-06-14,100,0,140,,Cold Outreach,Reference call,Closed
+OPP-0024,Phoenix Engineering - Growth Package,ACC-0100,CON-0350,REP-003,CMP-008,Proposal,286773,Growth Package,2023-08-04,,50,16,56,,Content Download,Executive meeting,Best Case
+OPP-0025,Forge Enterprises - Enterprise Platform,ACC-0089,CON-0312,REP-002,CMP-017,discovery,47582,Enterprise Platform,2024-08-14,,20,40,78,,Organic Search,Technical review,Pipeline
+OPP-0026,Cortex Labs - Add-On: Analytics,ACC-0011,CON-0041,REP-002,CMP-020,Negotiation,62668,Add-On: Analytics,2024-06-03,,75,18,88,,Trade Show,Contract review,Commit
+OPP-0027,Prime Dynamics - Enterprise Platform,ACC-0096,CON-0336,REP-010,CMP-016,Closed Won,31230,Enterprise Platform,2024-12-02,2025-05-31,100,0,180,,Content Download,Contract review,Closed
+OPP-0028,Nimbus Services - Growth Package,ACC-0119,CON-0418,REP-006,CMP-001,Proposal,38645,Growth Package,2023-11-17,,50%,45,43,,Content Download,,Best Case
+OPP-0029,Quantum Technologies - Enterprise Platform,ACC-0001,CON-0002,REP-007,CMP-018,Closed Lost,483059,Enterprise Platform,2023-05-27,2023-11-03,0,0,160,Timing not right,Trade Show,Send proposal,Omitted
+OPP-0030,Vanguard Group - Growth Package,ACC-0004,CON-0013,REP-016,CMP-007,Proposal Sent,180312,Growth Package,2024-04-03,,50,44,41,,Website,Technical review,Best Case
+OPP-0031,Stellar Consulting - Enterprise Platform,ACC-0113,CON-0397,REP-008,CMP-023,Quote,38424,Enterprise Platform,2024-01-23,,50,31,47,,Website,POC setup,Best Case
+OPP-0032,Lumina Corp - Professional Suite,ACC-0008,CON-0030,REP-007,CMP-021,Discovery,46683,Professional Suite,2023-03-05,,20,3,56,,Paid Search,Reference call,Pipeline
+OPP-0033,Prism Logistics - Professional Suite,ACC-0101,CON-0351,REP-002,CMP-023,Discovery,32310,Professional Suite,2024-06-30,,20,2,77,,Paid Search,POC setup,Pipeline
+OPP-0034,Beacon Services - Add-On: Analytics,ACC-0066,CON-0229,REP-012,CMP-017,Closed Won,37679,Add-On: Analytics,2023-05-23,2023-07-05,100,0,43,,Referral,Send proposal,Closed
+OPP-0035,Nimbus Technologies - Add-On: Security,ACC-0069,CON-0240,REP-009,CMP-018,Discovery,24605,Add-On: Security,2023-06-19,,20,26,54,,Paid Search,Schedule demo,Pipeline
+OPP-0036,Velocity Engineering - Professional Suite,ACC-0040,CON-0138,REP-006,CMP-014,Closed Lost,26482,Professional Suite,2023-08-10,2023-10-12,0,0,63,Budget constraints,Cold Outreach,Schedule demo,Omitted
+OPP-0037,Atlas Labs - Add-On: Integration,ACC-0088,CON-0308,REP-003,CMP-008,CLOSED LOST,111044,Add-On: Integration,2023-05-07,2023-09-02,0,0,118,Requirements changed,Trade Show,Executive meeting,Omitted
+OPP-0038,Prime Dynamics - Professional Suite,ACC-0096,CON-0335,REP-009,CMP-026,Closed Won,35831,Professional Suite,2023-04-15,2023-06-12,100,0,58,,Cold Outreach,POC setup,Closed
+OPP-0039,Cobalt Networks - Starter Plan,ACC-0103,CON-0359,REP-012,CMP-015,Closed Lost,66423,Starter Plan,2024-08-21,2025-01-08,0,0,140,No decision made,Partner,Technical review,Omitted
+OPP-0040,Pulse Dynamics - Enterprise Platform,ACC-0048,CON-0172,REP-009,CMP-019,Discovery,33218,Enterprise Platform,2024-09-15,,20,27,32,,Paid Search,POC setup,Pipeline
+OPP-0041,Titan Global - Add-On: Integration,ACC-0091,CON-0319,REP-014,CMP-009,Proposal,5606,Add-On: Integration,2023-08-19,,50,1,73,,Webinar,Schedule demo,Best Case
+OPP-0042,Pinnacle Systems - Growth Package,ACC-0041,CON-0142,REP-002,CMP-026,Prospecting,30258,Growth Package,2023-06-07,,10,23,68,,Organic Search,,Pipeline
+OPP-0043,Sterling Health - Add-On: Integration,ACC-0059,CON-0210,REP-003,CMP-030,Closed Won,32686,Add-On: Integration,2023-07-14,2023-08-19,100,0,36,,Partner,Send proposal,Closed
+OPP-0044,Prime Dynamics - Starter Plan,ACC-0096,CON-0335,REP-002,CMP-028,Prospecting,23646,Starter Plan,2023-02-15,,10,27,27,,Website,Contract review,Pipeline
+OPP-0045,Summit Cloud - Growth Package,ACC-0077,CON-0275,REP-005,CMP-001,Closed Won,"$11,433",Growth Package,2024-06-09,2024-11-23,100,0,167,,Website,Executive meeting,Closed
+OPP-0046,Cobalt Networks - Enterprise Platform,ACC-0103,CON-0356,REP-013,CMP-025,Closed Lost,87726,Enterprise Platform,2024-01-31,,0,0,163,Price too high,Partner,POC setup,Omitted
+OPP-0047,Slate Services - Growth Package,ACC-0012,CON-0044,REP-017,CMP-026,Closed Lost,20996,Growth Package,2024-03-06,2024-07-03,0,0,119,Internal solution preferred,Content Download,Reference call,Omitted
+OPP-0048,Cobalt Capital - Enterprise Platform,ACC-0098,CON-0342,REP-018,CMP-006,Negotiation,83682,Enterprise Platform,2024-01-25,,75,31,34,,Cold Outreach,Technical review,Commit
+OPP-0049,Onyx Networks - Professional Suite,ACC-0106,CON-0372,REP-001,CMP-023,Closed Lost,12357,Professional Suite,2024-10-15,2025-01-27,0,0,104,Timing not right,Cold Outreach,Contract review,Omitted
+OPP-0050,Atlas Networks - Starter Plan,ACC-0046,CON-0163,REP-014,CMP-014,Negotiation,44265,Starter Plan,2023-01-19,,75,2,83,,Trade Show,Send proposal,Commit
+OPP-0051,Stellar Systems - Professional Suite,ACC-0099,CON-0348,REP-013,CMP-011,Closed Lost,91544,Professional Suite,2024-06-16,2024-12-08,0,0,175,Champion left company,Content Download,Executive meeting,Omitted
+OPP-0052,Iron Energy - Professional Suite,ACC-0078,CON-0276,REP-018,CMP-009,Negotiation,25411,Professional Suite,2024-02-26,,75,31,48,,Organic Search,Send proposal,Commit
+OPP-0053,Cobalt AI - Professional Suite,ACC-0056,CON-0203,REP-013,CMP-005,Proposal,88555,Professional Suite,2024-04-05,,50,32,27,,Paid Search,Reference call,Best Case
+OPP-0054,Catalyst Group - Starter Plan,ACC-0039,CON-0135,REP-012,CMP-007,Proposal,94641,Starter Plan,2023-02-16,,50,26,41,,Referral,Contract review,Best Case
+OPP-0055,Nimbus Services - Growth Package,ACC-0119,CON-0418,REP-003,CMP-025,Closed Lost,33763,Growth Package,2023-02-19,2023-05-13,0,0,83,No decision made,Website,Send proposal,Omitted
+OPP-0056,Peak Health - Professional Suite,ACC-0018,CON-0063,REP-012,CMP-011,Proposal,464715,Professional Suite,2024-03-14,,50,31,76,,Cold Outreach,Contract review,Best Case
+OPP-0057,Peak Networks - Enterprise Platform,ACC-0003,CON-0010,REP-007,CMP-004,Negotiation,"$36,524",Enterprise Platform,2024-01-23,,75,11,68,,Paid Search,POC setup,Commit
+OPP-0058,Nexus Digital - Enterprise Platform,ACC-0037,CON-0127,REP-018,CMP-003,Discovery,28565,Enterprise Platform,2024-11-20,,20,43,22,,LinkedIn Ads,POC setup,Pipeline
+OPP-0059,Cortex Innovations - Custom Solution,ACC-0105,CON-0368,REP-010,CMP-013,Prospecting,8788,Custom Solution,2023-11-25,,10,19,90,,Website,Send proposal,Pipeline
+OPP-0060,Spark Services - Professional Suite,ACC-0086,CON-0300,REP-018,CMP-004,Closed Lost,67620,Professional Suite,2024-08-04,2024-12-29,0,0,147,Price too high,LinkedIn Ads,Executive meeting,Omitted
+OPP-0061,Cipher Ventures - Professional Suite,ACC-0049,CON-0177,REP-004,CMP-012,Prospecting,23487,Professional Suite,2023-08-08,,10,15,22,,Website,Send proposal,Pipeline
+OPP-0062,Zenith Health - Growth Package,ACC-0075,CON-0268,REP-003,CMP-028,Proposal,25133,Growth Package,2023-08-17,,50,15,17,,Cold Outreach,Executive meeting,Best Case
+OPP-0063,Amber Systems - Custom Solution,ACC-0014,CON-0052,REP-015,CMP-012,Lost,32051,Custom Solution,2024-08-02,2024-11-20,0,0,110,Internal solution preferred,Webinar,Technical review,Omitted
+OPP-0064,Beacon Services - Enterprise Platform,ACC-0066,CON-0228,REP-016,CMP-020,Prospecting,29745,Enterprise Platform,2024-01-03,,10,22,34,,Cold Outreach,POC setup,Pipeline
+OPP-0065,Cortex Dynamics - Enterprise Platform,ACC-0081,CON-0285,REP-013,CMP-009,Discovery,21371,Enterprise Platform,2023-01-05,,20,15,51,,Website,POC setup,Pipeline
+OPP-0066,Cipher Ventures - Starter Plan,ACC-0049,CON-0177,REP-015,CMP-026,Discovery,10165,Starter Plan,2023-04-15,,20,34,87,,Website,Executive meeting,Pipeline
+OPP-0067,Amber Systems - Enterprise Platform,ACC-0014,CON-0049,REP-017,CMP-002,Closed Lost,5784,Enterprise Platform,2024-06-03,2024-09-27,0,0,116,Internal solution preferred,Webinar,Send proposal,Omitted
+OPP-0068,Titan Global - Growth Package,ACC-0091,CON-0318,REP-018,CMP-024,Discovery,13328,Growth Package,2023-07-04,,20,36,52,,Referral,,Pipeline
+OPP-0069,Sterling Capital - Enterprise Platform,ACC-0082,CON-0289,REP-002,CMP-015,Negotiation,57779,Enterprise Platform,2023-07-18,,75,26,56,,Partner,Executive meeting,Commit
+OPP-0070,Catalyst Group - Custom Solution,ACC-0039,CON-0133,REP-010,CMP-018,Discovery,119758,Custom Solution,2023-01-16,,20,45,86,,LinkedIn Ads,Executive meeting,Pipeline
+OPP-0071,Nimbus Technologies - Professional Suite,ACC-0069,CON-0242,REP-018,CMP-004,Closed Won,21011,Professional Suite,2023-07-15,2023-12-10,100,0,148,,Paid Search,Executive meeting,Closed
+OPP-0072,Catalyst Analytics - Enterprise Platform,ACC-0047,CON-0166,REP-002,CMP-030,Closed Lost,"$29,401",Enterprise Platform,2023-03-17,2023-08-30,0,0,166,No decision made,Webinar,Reference call,Omitted
+OPP-0073,Cortex Dynamics - Professional Suite,ACC-0081,CON-0286,REP-004,CMP-013,Won,21288,Professional Suite,2023-05-05,2023-10-28,100,0,176,,Webinar,Schedule demo,Closed
+OPP-0074,Vanguard Group - Add-On: Analytics,ACC-0004,CON-0015,REP-009,CMP-003,Closed Lost,347722,Add-On: Analytics,2023-04-05,2023-06-05,0,0,61,No decision made,Content Download,Reference call,Omitted
+OPP-0075,Flux Energy - Professional Suite,ACC-0085,CON-0297,REP-005,CMP-018,Negotiation,18855,Professional Suite,2024-05-12,,75,3,43,,Referral,Schedule demo,Commit
+OPP-0076,Apex Consulting - Growth Package,ACC-0036,CON-0123,REP-003,CMP-010,Closed Won,29531,Growth Package,2023-03-13,2023-09-02,100,0,173,,Referral,Send proposal,Closed
+OPP-0077,Lumina Energy - Professional Suite,ACC-0044,CON-0154,REP-003,CMP-027,Proposal,12591,Professional Suite,2023-06-10,,50,38,15,,Referral,Executive meeting,Best Case
+OPP-0078,Orbit Capital - Starter Plan,ACC-0058,CON-0208,REP-002,CMP-021,Negotiation,90041,Starter Plan,2024-01-05,,75,4,64,,Cold Outreach,Schedule demo,Commit
+OPP-0079,Phoenix AI - Enterprise Platform,ACC-0038,CON-0130,REP-017,CMP-020,Discovery,17854,Enterprise Platform,2024-06-23,,20,17,60,,Webinar,Executive meeting,Pipeline
+OPP-0080,Pinnacle Systems - Growth Package,ACC-0041,CON-0141,REP-016,CMP-029,Negotiation,35958,Growth Package,2023-06-06,,75,4,73,,Referral,Send proposal,Commit
+OPP-0081,Helix Global - Growth Package,ACC-0029,CON-0100,REP-007,CMP-028,Proposal,97232,Growth Package,2023-09-29,,50,34,72,,Website,Contract review,Best Case
+OPP-0082,Ridge Software - Enterprise Platform,ACC-0032,CON-0110,REP-004,CMP-006,Won,95592,Enterprise Platform,2024-02-07,,100,0,103,,Webinar,Executive meeting,Closed
+OPP-0083,Pinnacle Dynamics - Starter Plan,ACC-0010,CON-0037,REP-001,CMP-012,Proposal,70918,Starter Plan,2023-01-18,,50,29,59,,Trade Show,Schedule demo,Best Case
+OPP-0084,Slate Enterprises - Professional Suite,ACC-0090,CON-0314,REP-018,CMP-019,Negotiation,30990,Professional Suite,2023-12-23,,75,44,19,,Paid Search,Send proposal,Commit
+OPP-0085,Nimbus Technologies - Enterprise Platform,ACC-0069,CON-0241,REP-013,CMP-007,Negotiation,11201,Enterprise Platform,2023-10-30,,75,15,65,,Website,Reference call,Commit
+OPP-0086,Catalyst Health - Custom Solution,ACC-0120,CON-0419,REP-010,CMP-023,Proposal,24044,Custom Solution,2023-03-04,,50,26,74,,Organic Search,Executive meeting,Best Case
+OPP-0087,Stellar Consulting - Growth Package,ACC-0113,CON-0397,REP-018,CMP-022,Closed Won,83003,Growth Package,2024-10-12,2025-01-19,100,0,99,,Partner,Schedule demo,Closed
+OPP-0088,Nimbus Analytics - Enterprise Platform,ACC-0060,CON-0213,REP-001,CMP-003,Negotiation,28962,Enterprise Platform,2023-09-10,,75%,4,73,,Cold Outreach,Send proposal,Commit
+OPP-0089,Titan Solutions - Professional Suite,ACC-0097,CON-0340,REP-003,CMP-002,Closed Lost,19543,Professional Suite,2024-05-12,2024-10-12,0,0,153,Champion left company,Organic Search,Contract review,Omitted
+OPP-0090,Catalyst Corp - Professional Suite,ACC-0104,CON-0361,REP-007,CMP-022,Closed Won,108011,Professional Suite,2024-03-30,2024-05-17,100,0,48,,Organic Search,Reference call,Closed
+OPP-0091,Vanguard Services - Professional Suite,ACC-0107,CON-0373,REP-002,CMP-018,Closed Won,139244,Professional Suite,2023-10-12,2023-12-04,100,0,53,,Referral,Schedule demo,Closed
+OPP-0092,Catalyst Corp - Professional Suite,ACC-0104,CON-0363,REP-012,CMP-008,Negotiation,196442,Professional Suite,2024-08-29,,75,15,81,,Referral,Reference call,Commit
+OPP-0093,Slate Enterprises - Growth Package,ACC-0090,CON-0316,REP-011,CMP-025,Proposal,12136,Growth Package,2023-06-15,,50,44,18,,Trade Show,Contract review,Best Case
+OPP-0094,Catalyst Analytics - Starter Plan,ACC-0047,CON-0165,REP-008,CMP-010,Proposal,106059,Starter Plan,2023-02-26,,50%,38,38,,Webinar,Reference call,Best Case
+OPP-0095,Slate Networks - Professional Suite,ACC-0045,CON-0160,REP-007,CMP-003,Closed Lost,"$36,301",Professional Suite,2023-04-25,2023-09-18,0,0,146,Price too high,Trade Show,Executive meeting,Omitted
+OPP-0096,Cobalt Capital - Add-On: Security,ACC-0098,CON-0342,REP-014,CMP-007,Closed Won,109064,Add-On: Security,2023-10-07,2023-12-14,100,0,68,,Trade Show,POC setup,Closed
+OPP-0097,Quantum Consulting - Add-On: Analytics,ACC-0109,CON-0384,REP-017,CMP-028,Closed Lost,46929,Add-On: Analytics,2023-12-04,2024-02-11,0,0,69,Internal solution preferred,Partner,,Omitted
+OPP-0098,Flux Energy - Professional Suite,ACC-0085,CON-0297,REP-003,CMP-008,Prospecting,20822,Professional Suite,2024-12-19,,10,13,30,,Cold Outreach,Reference call,Pipeline
+OPP-0099,Prime Capital - Growth Package,ACC-0057,CON-0205,REP-002,CMP-028,Proposal,343189,Growth Package,2023-01-07,,50,31,44,,Content Download,,Best Case
+OPP-0100,Iron Energy - Enterprise Platform,ACC-0078,CON-0276,REP-005,CMP-004,Negotiation,59433,Enterprise Platform,2023-05-05,,75,45,90,,Partner,Contract review,Commit
+OPP-0101,Catalyst Health - Add-On: Analytics,ACC-0120,CON-0421,REP-012,CMP-013,Proposal,18672,Add-On: Analytics,2024-02-07,,50,35,72,,Website,Schedule demo,Best Case
+OPP-0102,Phoenix AI - Growth Package,ACC-0038,CON-0130,REP-011,CMP-009,Prospecting,45248,Growth Package,2024-05-12,,10%,16,47,,LinkedIn Ads,,Pipeline
+OPP-0103,Slate Enterprises - Professional Suite,ACC-0090,CON-0317,REP-004,CMP-015,Closed Lost,14890,Professional Suite,2024-02-12,2024-06-13,0,0,122,Budget constraints,Content Download,Send proposal,Omitted
+OPP-0104,Atlas Logistics - Enterprise Platform,ACC-0080,CON-0283,REP-006,CMP-021,Prospecting,"$102,400",Enterprise Platform,2023-02-24,,10,8,22,,Paid Search,POC setup,Pipeline
+OPP-0105,Sterling Cloud - Growth Package,ACC-0055,CON-0200,REP-003,CMP-027,Closed Lost,75250,Growth Package,2023-03-14,2023-06-01,0,0,79,Champion left company,Organic Search,Schedule demo,Omitted
+OPP-0106,Peak Health - Growth Package,ACC-0018,CON-0062,REP-003,CMP-012,Prospecting,437903,Growth Package,2023-01-02,,10,9,39,,Partner,Executive meeting,Pipeline
+OPP-0107,Spark Services - Add-On: Analytics,ACC-0086,CON-0299,REP-013,CMP-027,Closed Won,107915,Add-On: Analytics,2024-11-27,2025-05-19,100,0,173,,Cold Outreach,Technical review,Closed
+OPP-0108,Cipher Networks - Growth Package,ACC-0026,CON-0086,REP-007,CMP-006,Proposal,49393,Growth Package,2023-03-04,,50,32,74,,Trade Show,Reference call,Best Case
+OPP-0109,Helix Media - Enterprise Platform,ACC-0110,CON-0386,REP-012,CMP-012,Prospecting,33153,Enterprise Platform,2024-03-05,,10,5,82,,Partner,Technical review,Pipeline
+OPP-0110,Stellar Consulting - Growth Package,ACC-0113,CON-0396,REP-005,CMP-012,Discovery,25696,Growth Package,2024-02-25,,20,26,51,,Paid Search,,Pipeline
+OPP-0111,Cobalt Innovations - Add-On: Analytics,ACC-0050,CON-0181,REP-003,CMP-029,Closed Won,109081,Add-On: Analytics,2024-10-06,2025-01-01,100,0,87,,LinkedIn Ads,Contract review,Closed
+OPP-0112,Beacon AI - Professional Suite,ACC-0053,CON-0189,REP-009,CMP-003,Closed Won,94632,Professional Suite,2024-12-07,2025-03-08,100,0,91,,Trade Show,POC setup,Closed
+OPP-0113,Apex Logistics - Add-On: Analytics,ACC-0117,CON-0411,REP-003,CMP-007,Negotiation,16959,Add-On: Analytics,2024-04-18,,75,10,43,,Organic Search,Schedule demo,Commit
+OPP-0114,Quantum Media - Enterprise Platform,ACC-0092,CON-0324,REP-008,CMP-022,Closed Lost,123354,Enterprise Platform,2023-07-03,2023-12-16,0,0,166,Internal solution preferred,Cold Outreach,Schedule demo,Omitted
+OPP-0115,Slate Dynamics - Growth Package,ACC-0023,CON-0079,REP-013,CMP-009,Negotiation,186334,Growth Package,2023-09-04,,75,40,87,,Content Download,Technical review,Commit
+OPP-0116,Catalyst Health - Professional Suite,ACC-0120,CON-0421,REP-006,CMP-023,Closed Lost,32162,Professional Suite,2023-07-09,2023-10-12,0,0,95,Champion left company,Trade Show,Reference call,Omitted
+OPP-0117,Stellar Systems - Enterprise Platform,ACC-0099,CON-0348,REP-018,CMP-030,Discovery,30223,Enterprise Platform,2024-06-03,,20,15,43,,Website,Reference call,Pipeline
+OPP-0118,Orbit Analytics - Add-On: Analytics,ACC-0033,CON-0112,REP-001,CMP-019,Closed Won,301082,Add-On: Analytics,2023-11-25,2024-01-15,100,0,51,,Content Download,POC setup,Closed
+OPP-0119,Summit Cloud - Growth Package,ACC-0077,CON-0275,REP-002,CMP-022,Closed Lost,36554,Growth Package,2024-12-16,2025-05-30,0%,0,165,Budget constraints,LinkedIn Ads,POC setup,Omitted
+OPP-0120,Nova AI - Custom Solution,ACC-0074,CON-0263,REP-004,CMP-013,Closed Won,22461,Custom Solution,2023-01-17,2023-05-26,100,0,129,,Cold Outreach,Technical review,Closed
+OPP-0121,Apex Capital - Professional Suite,ACC-0015,CON-0054,REP-014,CMP-021,Negotiation,61789,Professional Suite,2024-02-11,,75,13,56,,Partner,Executive meeting,Commit
+OPP-0122,Pinnacle Dynamics - Growth Package,ACC-0010,CON-0036,REP-018,CMP-010,Closed Won,"$60,180",Growth Package,2023-06-29,2023-12-26,100,0,180,,Cold Outreach,,Closed
+OPP-0123,Stellar Systems - Custom Solution,ACC-0099,CON-0348,REP-008,CMP-003,Needs Analysis,62055,Custom Solution,2024-08-07,,20,38,55,,Content Download,Schedule demo,Pipeline
+OPP-0124,Pinnacle Digital - Enterprise Platform,ACC-0073,CON-0260,REP-005,CMP-020,Proposal,10592,Enterprise Platform,2024-04-07,,50,31,42,,Webinar,,Best Case
+OPP-0125,Vertex Technologies - Professional Suite,ACC-0002,CON-0009,REP-007,CMP-021,Discovery,236198,Professional Suite,2024-03-11,,20,42,74,,Webinar,Schedule demo,Pipeline
+OPP-0126,Amber Systems - Professional Suite,ACC-0014,CON-0050,REP-006,CMP-006,Proposal,15509,Professional Suite,2024-07-22,,50,2,16,,Partner,Send proposal,Best Case
+OPP-0127,Catalyst Analytics - Growth Package,ACC-0047,CON-0166,REP-013,CMP-018,Won,81606,Growth Package,2023-02-02,2023-04-10,100,0,67,,LinkedIn Ads,Executive meeting,Closed
+OPP-0128,Sterling Capital - Starter Plan,ACC-0082,CON-0288,REP-018,CMP-024,Negotiation,37450,Starter Plan,2024-06-07,,75,3,75,,Partner,Contract review,Commit
+OPP-0129,Cortex Labs - Growth Package,ACC-0011,CON-0041,REP-006,CMP-008,Closed Won,61287,Growth Package,2023-08-24,2023-12-06,100,0,104,,LinkedIn Ads,Technical review,Closed
+OPP-0130,Quantum Technologies - Add-On: Analytics,ACC-0001,CON-0002,REP-016,CMP-006,Prospecting,285504,Add-On: Analytics,2023-01-07,,10,36,52,,LinkedIn Ads,,Pipeline
+OPP-0131,Orbit Analytics - Starter Plan,ACC-0033,CON-0115,REP-003,CMP-015,Closed Won,306930,Starter Plan,2024-11-29,2025-04-18,100,0,140,,Trade Show,Reference call,Closed
+OPP-0132,Zenith Corp - Professional Suite,ACC-0042,CON-0146,REP-003,CMP-019,Closed Won,221566,Professional Suite,2024-10-01,2025-01-29,100,0,120,,Website,Send proposal,Closed
+OPP-0133,Catalyst Analytics - Starter Plan,ACC-0047,CON-0165,REP-003,CMP-013,Discovery,54790,Starter Plan,2024-06-09,,20,17,31,,LinkedIn Ads,Reference call,Pipeline
+OPP-0134,Stellar Consulting - Professional Suite,ACC-0113,CON-0396,REP-006,CMP-009,Prospecting,42499,Professional Suite,2024-12-07,,10,29,32,,LinkedIn Ads,Contract review,Pipeline
+OPP-0135,Zenith Corp - Starter Plan,ACC-0042,CON-0146,REP-002,CMP-029,Closed Won,51478,Starter Plan,2024-10-31,2025-01-17,100,0,78,,LinkedIn Ads,Executive meeting,Closed
+OPP-0136,Cipher Networks - Enterprise Platform,ACC-0026,CON-0088,REP-015,CMP-030,Closed Won,71982,Enterprise Platform,2023-07-29,2024-01-21,100%,0,176,,Partner,Send proposal,Closed
+OPP-0137,Ridge Logistics - Professional Suite,ACC-0111,CON-0391,REP-004,CMP-021,Negotiation,13124,Professional Suite,2024-12-27,,75,28,64,,Partner,,Commit
+OPP-0138,Pulse Health - Professional Suite,ACC-0094,CON-0329,REP-010,CMP-023,Discovery,5094,Professional Suite,2023-09-12,,20%,18,47,,Paid Search,Send proposal,Pipeline
+OPP-0139,Cobalt Innovations - Enterprise Platform,ACC-0050,CON-0180,REP-004,CMP-018,Proposal,75857,Enterprise Platform,2024-02-05,,50,44,84,,Referral,Executive meeting,Best Case
+OPP-0140,Prism Logistics - Enterprise Platform,ACC-0101,CON-0351,REP-011,CMP-008,Proposal,100968,Enterprise Platform,2023-04-13,,50,27,53,,LinkedIn Ads,Reference call,Best Case
+OPP-0141,Vanguard Services - Enterprise Platform,ACC-0107,CON-0377,REP-006,CMP-022,Closed Won,205041,Enterprise Platform,2023-01-04,2023-02-27,100,0,54,,Website,POC setup,Closed
+OPP-0142,Cortex Innovations - Starter Plan,ACC-0105,CON-0369,REP-001,CMP-016,Closed Won,32243,Starter Plan,2024-09-22,2024-11-16,100,0,55,,Trade Show,Schedule demo,Closed
+OPP-0143,Stellar Services - Professional Suite,ACC-0043,CON-0152,REP-006,CMP-011,Proposal,416021,Professional Suite,2023-12-06,,50%,11,32,,Partner,Send proposal,Best Case
+OPP-0144,Zenith Corp - Growth Package,ACC-0042,CON-0149,REP-017,CMP-027,Closed Lost,389697,Growth Package,2023-07-17,2023-12-07,0,0,143,Timing not right,Content Download,Executive meeting,Omitted
+OPP-0145,Iron AI - Starter Plan,ACC-0095,CON-0334,REP-002,CMP-025,Closed Lost,37853,Starter Plan,2024-05-23,2024-09-17,0,0,117,Timing not right,Organic Search,POC setup,Omitted
+OPP-0146,Horizon Services - Add-On: Analytics,ACC-0006,CON-0019,REP-004,CMP-025,Closed Lost,"$457,001",Add-On: Analytics,2023-04-29,2023-07-08,0,0,70,Requirements changed,Partner,Reference call,Omitted
+OPP-0147,Vanguard Services - Enterprise Platform,ACC-0107,CON-0376,REP-006,CMP-002,Closed Won,339492,Enterprise Platform,2024-04-01,,100,0,167,,Website,Contract review,Closed
+OPP-0148,Cortex Labs - Professional Suite,ACC-0011,CON-0040,REP-015,CMP-008,Closed Won,46189,Professional Suite,2024-06-28,2024-08-02,100,0,35,,Content Download,Send proposal,Closed
+OPP-0149,Titan Global - Add-On: Analytics,ACC-0091,CON-0318,REP-016,CMP-027,Negotiation,25283,Add-On: Analytics,2024-07-10,,75,9,37,,Organic Search,Contract review,Commit
+OPP-0150,Pulse Dynamics - Professional Suite,ACC-0048,CON-0171,REP-011,CMP-028,Closed Won,16865,Professional Suite,2024-11-07,2024-12-18,100,0,41,,Content Download,Reference call,Closed
+OPP-0151,Prime Capital - Enterprise Platform,ACC-0057,CON-0205,REP-011,CMP-002,Closed Won,497002,Enterprise Platform,2024-05-22,2024-07-13,100,0,52,,Trade Show,,Closed
+OPP-0152,Cobalt Technologies - Professional Suite,ACC-0076,CON-0270,REP-018,CMP-026,Closed Won,26715,Professional Suite,2023-01-19,2023-06-17,100,0,149,,LinkedIn Ads,,Closed
+OPP-0153,Vanguard Media - Enterprise Platform,ACC-0112,CON-0394,REP-009,CMP-011,Discovery,30497,Enterprise Platform,2024-11-30,,20,37,60,,Partner,,Pipeline
+OPP-0154,Apex Logistics - Enterprise Platform,ACC-0117,CON-0408,REP-002,CMP-005,Closed Won,37005,Enterprise Platform,2023-12-23,2024-03-08,100,0,76,,Trade Show,Contract review,Closed
+OPP-0155,Cipher Ventures - Enterprise Platform,ACC-0049,CON-0178,REP-017,CMP-013,Prospecting,38686,Enterprise Platform,2024-01-20,,10,30,70,,Paid Search,Technical review,Pipeline
+OPP-0156,Spark Services - Professional Suite,ACC-0086,CON-0300,REP-017,CMP-013,Closed Won,79991,Professional Suite,2023-01-08,2023-04-19,100,0,101,,Paid Search,Schedule demo,Closed
+OPP-0157,Prime Dynamics - Enterprise Platform,ACC-0096,CON-0338,REP-008,CMP-009,Closed Lost,13299,Enterprise Platform,2024-08-14,2025-01-10,0,0,149,Requirements changed,Webinar,Send proposal,Omitted
+OPP-0158,Apex Logistics - Add-On: Integration,ACC-0117,CON-0409,REP-008,CMP-003,Closed Won,113063,Add-On: Integration,2024-06-17,2024-12-02,100,0,168,,Content Download,Technical review,Closed
+OPP-0159,Beacon Services - Custom Solution,ACC-0066,CON-0230,REP-012,CMP-008,Closed Won,21921,Custom Solution,2024-06-08,2024-09-06,100,0,90,,Cold Outreach,Reference call,Closed
+OPP-0160,Slate Enterprises - Growth Package,ACC-0090,CON-0314,REP-008,CMP-007,Closed Lost,5560,Growth Package,2024-12-29,2025-01-29,0,0,31,Price too high,Organic Search,Executive meeting,Omitted
+OPP-0161,Apex Networks - Add-On: Analytics,ACC-0079,CON-0279,REP-010,CMP-030,Negotiation,21557,Add-On: Analytics,2023-11-17,,75,20,50,,Paid Search,Send proposal,Commit
+OPP-0162,Orbit Capital - Growth Package,ACC-0058,CON-0208,REP-013,CMP-009,Closed Won,32752,Growth Package,2023-06-24,2023-10-30,100%,0,128,,Content Download,Executive meeting,Closed
+OPP-0163,Horizon Dynamics - Starter Plan,ACC-0084,CON-0293,REP-008,CMP-019,Closed Lost,89454,Starter Plan,2024-04-07,2024-06-03,0,0,57,Budget constraints,Referral,Contract review,Omitted
+OPP-0164,Lumina Energy - Add-On: Analytics,ACC-0044,CON-0154,REP-017,CMP-029,Closed Won,8551,Add-On: Analytics,2024-09-17,2025-02-12,100,0,148,,Organic Search,Reference call,Closed
+OPP-0165,Catalyst Analytics - Professional Suite,ACC-0047,CON-0167,REP-017,CMP-023,Closed Won,44224,Professional Suite,2024-04-06,2024-09-10,100,0,157,,Partner,Schedule demo,Closed
+OPP-0166,Cipher Ventures - Starter Plan,ACC-0049,CON-0178,REP-016,CMP-011,Closed Lost,19292,Starter Plan,2023-11-13,2024-02-29,0,0,108,Price too high,Trade Show,Send proposal,Omitted
+OPP-0167,Prime Capital - Professional Suite,ACC-0057,CON-0205,REP-004,CMP-007,Closed Lost,99240,Professional Suite,2024-04-21,2024-07-09,0,0,79,Budget constraints,Website,,Omitted
+OPP-0168,Beacon Services - Enterprise Platform,ACC-0066,CON-0228,REP-018,CMP-025,Closed Won,14739,Enterprise Platform,2024-02-02,2024-04-20,100,0,78,,Partner,POC setup,Closed
+OPP-0169,Nexus Digital - Growth Package,ACC-0037,CON-0126,REP-001,CMP-021,Negotiation,92053,Growth Package,2023-07-13,,75,9,85,,Content Download,Send proposal,Commit
+OPP-0170,Pulse Health - Professional Suite,ACC-0094,CON-0330,REP-006,CMP-016,Closed Lost,14059,Professional Suite,2023-03-31,2023-08-08,0,0,130,No decision made,Cold Outreach,Contract review,Omitted
+OPP-0171,Pinnacle Systems - Growth Package,ACC-0041,CON-0140,REP-011,CMP-009,Closed Won,15215,Growth Package,2023-10-19,2024-01-24,100,0,97,,Website,Contract review,Closed
+OPP-0172,Peak Health - Professional Suite,ACC-0018,CON-0062,REP-005,CMP-013,Negotiation,89235,Professional Suite,2023-10-02,,75,40,57,,Website,Contract review,Commit
+OPP-0173,Titan Global - Custom Solution,ACC-0091,CON-0320,REP-012,CMP-029,Proposal,34588,Custom Solution,2024-01-12,,50,3,34,,Website,Send proposal,Best Case
+OPP-0174,Beacon AI - Custom Solution,ACC-0053,CON-0190,REP-004,CMP-030,Prospecting,69800,Custom Solution,2023-09-15,,10,17,61,,Organic Search,Executive meeting,Pipeline
+OPP-0175,Cobalt Networks - Growth Package,ACC-0103,CON-0359,REP-016,CMP-021,Closed Lost,29126,Growth Package,2023-04-24,,0,0,171,Chose competitor,LinkedIn Ads,,Omitted
+OPP-0176,Vanguard Enterprises - Enterprise Platform,ACC-0087,CON-0306,REP-001,CMP-015,Prospecting,31556,Enterprise Platform,2023-11-29,,10,10,36,,LinkedIn Ads,Contract review,Pipeline
+OPP-0177,Horizon Dynamics - Growth Package,ACC-0084,CON-0293,REP-001,CMP-005,Proposal,69951,Growth Package,2024-01-31,,50%,23,46,,Website,Executive meeting,Best Case
+OPP-0178,Pulse Dynamics - Custom Solution,ACC-0048,CON-0171,REP-012,CMP-022,Closed Won,8345,Custom Solution,2023-12-15,2024-02-15,100,0,62,,Trade Show,POC setup,Closed
+OPP-0179,Sterling Cloud - Growth Package,ACC-0055,CON-0200,REP-001,CMP-009,Negotiation,85639,Growth Package,2024-05-25,,75%,44,54,,Trade Show,Contract review,Commit
+OPP-0180,Zenith Partners - Starter Plan,ACC-0083,CON-0291,REP-005,CMP-005,Closed Lost,150498,Starter Plan,2024-02-24,2024-08-19,0,0,177,Budget constraints,Referral,Reference call,Omitted
+OPP-0181,Cipher AI - Growth Package,ACC-0005,CON-0018,REP-001,CMP-006,Closed Won,21003,Growth Package,2023-07-02,2023-11-11,100,0,132,,LinkedIn Ads,Reference call,Closed
+OPP-0182,Forge Engineering - Growth Package,ACC-0114,CON-0399,REP-001,CMP-008,Discovery,23135,Growth Package,2024-12-03,,20,24,58,,Website,Reference call,Pipeline
+OPP-0183,Amber Systems - Enterprise Platform,ACC-0014,CON-0052,REP-015,CMP-024,Negotiation,35292,Enterprise Platform,2023-02-08,,75,5,58,,Paid Search,Technical review,Commit
+OPP-0184,Cipher AI - Growth Package,ACC-0005,CON-0016,REP-002,CMP-018,Closed Lost,"$21,570",Growth Package,2024-08-21,2024-12-08,0,0,109,Price too high,Webinar,,Omitted
+OPP-0185,Stratos Analytics - Growth Package,ACC-0115,CON-0402,REP-006,CMP-018,Discovery,9842,Growth Package,2024-01-27,,20,13,45,,Trade Show,Schedule demo,Pipeline
+OPP-0186,Iron AI - Add-On: Analytics,ACC-0095,CON-0334,REP-006,CMP-025,Closed Won,29742,Add-On: Analytics,2024-10-26,2024-11-25,100,0,30,,Trade Show,Send proposal,Closed
+OPP-0187,Crest Services - Add-On: Integration,ACC-0062,CON-0219,REP-003,CMP-009,Closed Lost,"$20,521",Add-On: Integration,2023-06-27,2023-08-10,0,0,44,No decision made,LinkedIn Ads,Contract review,Omitted
+OPP-0188,Horizon Dynamics - Enterprise Platform,ACC-0084,CON-0293,REP-015,CMP-024,Discovery,117158,Enterprise Platform,2023-10-14,,20,19,86,,Content Download,,Pipeline
+OPP-0189,Iron AI - Professional Suite,ACC-0095,CON-0334,REP-018,CMP-019,Closed Lost,34043,Professional Suite,2023-06-20,2023-08-04,0,0,45,No decision made,LinkedIn Ads,Send proposal,Omitted
+OPP-0190,Cortex Labs - Professional Suite,ACC-0011,CON-0041,REP-006,CMP-011,Closed Won,"$53,159",Professional Suite,2024-08-13,2024-11-17,100,0,96,,Webinar,POC setup,Closed
+OPP-0191,Peak Systems - Add-On: Analytics,ACC-0065,CON-0225,REP-011,CMP-014,Negotiation,56889,Add-On: Analytics,2023-10-05,,75%,27,17,,Webinar,Executive meeting,Commit
+OPP-0192,Prime Capital - Professional Suite,ACC-0057,CON-0205,REP-005,CMP-029,Discovery,291713,Professional Suite,2023-12-17,,20,36,74,,Referral,,Pipeline
+OPP-0193,Nimbus Ventures - Starter Plan,ACC-0064,CON-0224,REP-018,CMP-019,Negotiation,106341,Starter Plan,2023-01-15,,75,18,68,,Content Download,,Commit
+OPP-0194,Nimbus Analytics - Growth Package,ACC-0060,CON-0211,REP-015,CMP-013,Prospecting,95585,Growth Package,2024-03-20,,10,39,73,,LinkedIn Ads,Executive meeting,Pipeline
+OPP-0195,Summit Health - Custom Solution,ACC-0020,CON-0069,REP-013,CMP-012,Discovery,467673,Custom Solution,2024-09-05,,20,26,24,,Webinar,Executive meeting,Pipeline
+OPP-0196,Prime Consulting - Enterprise Platform,ACC-0016,CON-0057,REP-015,CMP-008,Proposal,37289,Enterprise Platform,2023-01-02,,50,34,69,,Website,POC setup,Best Case
+OPP-0197,Cobalt Innovations - Enterprise Platform,ACC-0050,CON-0181,REP-013,CMP-005,Prospecting,41380,Enterprise Platform,2024-06-11,,10,42,66,,Webinar,Executive meeting,Pipeline
+OPP-0198,Crest Consulting - Enterprise Platform,ACC-0061,CON-0214,REP-012,CMP-017,Negotiation,324567,Enterprise Platform,2023-05-28,,75,8,37,,Referral,Technical review,Commit
+OPP-0199,Stratos Innovations - Add-On: Analytics,ACC-0072,CON-0254,REP-012,CMP-001,Closed Won,191587,Add-On: Analytics,2024-01-18,2024-03-09,100,0,51,,Website,Schedule demo,Closed
+OPP-0200,Nova AI - Enterprise Platform,ACC-0074,CON-0264,REP-003,CMP-016,Prospecting,33835,Enterprise Platform,2024-07-23,,10,45,30,,Cold Outreach,Send proposal,Pipeline
+OPP-0201,Forge Enterprises - Enterprise Platform,ACC-0089,CON-0313,REP-017,CMP-003,Closed Lost,"$28,470",Enterprise Platform,2024-05-12,2024-09-12,0,0,123,Price too high,Cold Outreach,Schedule demo,Omitted
+OPP-0202,Phoenix Systems - Professional Suite,ACC-0093,CON-0328,REP-002,CMP-025,Prospecting,44633,Professional Suite,2023-10-20,,10,36,89,,Content Download,,Pipeline
+OPP-0203,Summit Cloud - Professional Suite,ACC-0077,CON-0275,REP-013,CMP-002,Discovery,24246,Professional Suite,2024-12-17,,20,43,21,,Content Download,Schedule demo,Pipeline
+OPP-0204,Slate Services - Growth Package,ACC-0012,CON-0042,REP-002,CMP-016,Closed Won,21684,Growth Package,2023-02-22,2023-04-20,100,0,57,,Content Download,Send proposal,Closed
+OPP-0205,Phoenix Systems - Starter Plan,ACC-0093,CON-0325,REP-006,CMP-028,Prospecting,60615,Starter Plan,2024-01-17,,10,37,75,,LinkedIn Ads,Contract review,Pipeline
+OPP-0206,Titan Global - Growth Package,ACC-0091,CON-0318,REP-006,CMP-004,Prospecting,16281,Growth Package,2023-03-25,,10,31,61,,Organic Search,,Pipeline
+OPP-0207,Orbit Innovations - Professional Suite,ACC-0035,CON-0120,REP-015,CMP-005,Proposal,32673,Professional Suite,2024-10-17,,50,29,54,,Referral,Technical review,Best Case
+OPP-0208,Slate Networks - Enterprise Platform,ACC-0045,CON-0160,REP-005,CMP-022,Closed Won,21902,Enterprise Platform,2024-11-10,2025-01-21,100,0,72,,Paid Search,Reference call,Closed
+OPP-0209,Nexus Digital - Add-On: Security,ACC-0037,CON-0127,REP-004,CMP-021,Negotiation,20157,Add-On: Security,2023-08-05,,75%,44,61,,Paid Search,Contract review,Commit
+OPP-0210,Velocity Solutions - Starter Plan,ACC-0031,CON-0107,REP-015,CMP-006,Closed Lost,467449,Starter Plan,2024-03-30,2024-08-08,0,0,131,Price too high,Webinar,Schedule demo,Omitted
+OPP-0211,Prime Dynamics - Starter Plan,ACC-0096,CON-0335,REP-013,CMP-026,Proposal,37532,Starter Plan,2024-06-26,,50,30,53,,Organic Search,Send proposal,Best Case
+OPP-0212,Cobalt Networks - Growth Package,ACC-0103,CON-0360,REP-012,CMP-015,Closed Won,66247,Growth Package,2023-11-02,2024-04-12,100,0,162,,Referral,Executive meeting,Closed
+OPP-0213,Cobalt Technologies - Professional Suite,ACC-0076,CON-0270,REP-002,CMP-022,closed lost,27112,Professional Suite,2023-08-05,2024-01-10,0,0,158,Champion left company,Website,POC setup,Omitted
+OPP-0214,Prime Capital - Growth Package,ACC-0057,CON-0205,REP-009,CMP-014,Prospecting,373591,Growth Package,2023-12-05,,10,28,41,,LinkedIn Ads,Executive meeting,Pipeline
+OPP-0215,Pulse Dynamics - Add-On: Integration,ACC-0048,CON-0171,REP-008,CMP-020,Closed Lost,12161,Add-On: Integration,2023-05-29,2023-07-22,0,0,54,Chose competitor,Website,POC setup,Omitted
+OPP-0216,Cobalt Networks - Add-On: Integration,ACC-0103,CON-0360,REP-003,CMP-003,Negotiation,70612,Add-On: Integration,2023-09-14,,75,40,85,,Content Download,Contract review,Commit
+OPP-0217,Cortex Innovations - Enterprise Platform,ACC-0105,CON-0366,REP-006,CMP-013,Proposal,32004,Enterprise Platform,2023-09-06,,50,43,41,,Website,,Best Case
+OPP-0218,Phoenix Systems - Add-On: Integration,ACC-0093,CON-0327,REP-007,CMP-013,Closed Lost,84713,Add-On: Integration,2024-12-10,2025-01-11,0,0,32,Budget constraints,LinkedIn Ads,Technical review,Omitted
+OPP-0219,Flux Energy - Starter Plan,ACC-0085,CON-0297,REP-014,CMP-020,Proposal,37462,Starter Plan,2023-06-08,,50,9,16,,Content Download,POC setup,Best Case
+OPP-0220,Phoenix AI - Add-On: Analytics,ACC-0038,CON-0129,REP-018,CMP-015,Closed Won,78474,Add-On: Analytics,2024-08-11,2025-01-28,100,0,170,,Organic Search,Technical review,Closed
+OPP-0221,Orbit Corp - Professional Suite,ACC-0009,CON-0034,REP-010,CMP-017,Quote,23352,Professional Suite,2024-11-30,,50,25,15,,Referral,Technical review,Best Case
+OPP-0222,Zenith Health - Starter Plan,ACC-0075,CON-0269,REP-008,CMP-009,Negotiation,21519,Starter Plan,2023-04-17,,75,12,25,,Referral,Reference call,Commit
+OPP-0223,Cortex Labs - Add-On: Analytics,ACC-0011,CON-0039,REP-015,CMP-018,Proposal,21215,Add-On: Analytics,2024-05-26,,50,23,33,,Organic Search,Technical review,Best Case
+OPP-0224,Sterling Cloud - Growth Package,ACC-0055,CON-0200,REP-015,CMP-028,Closed Lost,82956,Growth Package,2024-09-26,2025-02-19,0,0,146,Price too high,Cold Outreach,POC setup,Omitted
+OPP-0225,Phoenix AI - Starter Plan,ACC-0038,CON-0130,REP-009,CMP-001,Proposal,74233,Starter Plan,2024-06-09,,50,5,45,,Referral,Send proposal,Best Case
+OPP-0226,Apex Capital - Custom Solution,ACC-0015,CON-0054,REP-005,CMP-022,Closed Lost,51709,Custom Solution,2024-03-01,2024-06-23,0,0,114,Internal solution preferred,LinkedIn Ads,,Omitted
+OPP-0227,Stellar Services - Add-On: Integration,ACC-0043,CON-0152,REP-003,CMP-024,Discovery,247592,Add-On: Integration,2024-08-18,,20,34,18,,Paid Search,Technical review,Pipeline
+OPP-0228,Amber Energy - Professional Suite,ACC-0108,CON-0380,REP-009,CMP-004,Closed Lost,77720,Professional Suite,2023-10-21,2024-01-21,0,0,92,Requirements changed,Webinar,Schedule demo,Omitted
+OPP-0229,Vector Ventures - Starter Plan,ACC-0118,CON-0414,REP-003,CMP-005,Closed Won,31349,Starter Plan,2024-02-24,2024-04-28,100,0,64,,Trade Show,Send proposal,Closed
+OPP-0230,Catalyst Corp - Professional Suite,ACC-0104,CON-0361,REP-015,CMP-022,Negotiation,371540,Professional Suite,2024-11-04,,75,2,55,,Trade Show,Schedule demo,Commit
+OPP-0231,Cipher Ventures - Professional Suite,ACC-0049,CON-0175,REP-002,CMP-029,Discovery,24628,Professional Suite,2024-12-24,,20%,4,42,,Cold Outreach,Technical review,Pipeline
+OPP-0232,Catalyst Corp - Enterprise Platform,ACC-0104,CON-0361,REP-016,CMP-018,Negotiation,390105,Enterprise Platform,2024-07-03,,75,20,73,,Content Download,Reference call,Commit
+OPP-0233,Iron Global - Starter Plan,ACC-0025,CON-0082,REP-003,CMP-006,Closed Won,159946,Starter Plan,2023-05-14,2023-10-30,100,0,169,,Cold Outreach,Technical review,Closed
+OPP-0234,Stratos Innovations - Professional Suite,ACC-0072,CON-0257,REP-016,CMP-025,Closed Lost,268206,Professional Suite,2023-02-18,2023-04-08,0,0,49,Champion left company,Content Download,POC setup,Omitted
+OPP-0235,Beacon Services - Starter Plan,ACC-0066,CON-0230,REP-013,CMP-009,Proposal,26371,Starter Plan,2023-08-26,,50,19,25,,Partner,Send proposal,Best Case
+OPP-0236,Lumina Consulting - Add-On: Integration,ACC-0022,CON-0074,REP-018,CMP-025,Discovery,37459,Add-On: Integration,2023-12-13,,20,34,84,,Webinar,Reference call,Pipeline
+OPP-0237,Zenith Health - Starter Plan,ACC-0075,CON-0268,REP-002,CMP-021,Proposal,39470,Starter Plan,2024-09-20,,50,12,83,,Partner,Technical review,Best Case
+OPP-0238,Forge Enterprises - Enterprise Platform,ACC-0089,CON-0312,REP-018,CMP-011,Closed Lost,58035,Enterprise Platform,2024-04-04,2024-06-12,0,0,69,Chose competitor,Trade Show,Technical review,Omitted
+OPP-0239,Cortex Innovations - Starter Plan,ACC-0105,CON-0369,REP-018,CMP-004,Closed Lost,15982,Starter Plan,2023-04-04,2023-06-26,0,0,83,Budget constraints,Trade Show,Reference call,Omitted
+OPP-0240,Cipher Ventures - Add-On: Security,ACC-0049,CON-0177,REP-017,CMP-010,Discovery,34000,Add-On: Security,2023-10-28,,20,31,84,,Webinar,Technical review,Pipeline
+OPP-0241,Sterling Cloud - Growth Package,ACC-0055,CON-0199,REP-018,CMP-014,Negotiation,84361,Growth Package,2023-07-10,,75,25,18,,Trade Show,Technical review,Commit
+OPP-0242,Quantum Technologies - Professional Suite,ACC-0001,CON-0004,REP-017,CMP-006,Closed Won,485768,Professional Suite,2024-04-04,2024-07-11,100,0,98,,Paid Search,Send proposal,Closed
+OPP-0243,Beacon AI - Professional Suite,ACC-0053,CON-0191,REP-006,CMP-015,Proposal,44080,Professional Suite,2024-07-03,,50,41,59,,Content Download,,Best Case
+OPP-0244,Ridge Software - Enterprise Platform,ACC-0032,CON-0111,REP-011,CMP-001,Discovery,100245,Enterprise Platform,2023-06-27,,20,29,78,,Website,Send proposal,Pipeline
+OPP-0245,Orbit Analytics - Growth Package,ACC-0033,CON-0113,REP-011,CMP-009,Closed Won,419999,Growth Package,2023-12-14,2024-06-10,100,0,179,N/A,Website,Technical review,Closed
+OPP-0246,Phoenix Engineering - Growth Package,ACC-0100,CON-0349,REP-015,CMP-011,Closed Won,116355,Growth Package,2024-10-13,2024-12-25,100,0,73,,Cold Outreach,Send proposal,Closed
+OPP-0247,Velocity Engineering - Professional Suite,ACC-0040,CON-0138,REP-006,CMP-024,Closed Lost,34974,Professional Suite,2023-02-12,2023-06-06,0,0,114,Champion left company,Webinar,Contract review,Omitted
+OPP-0248,Zenith Health - Enterprise Platform,ACC-0075,CON-0269,REP-015,CMP-029,Prospecting,11832,Enterprise Platform,2024-10-26,,10,31,86,,Partner,Schedule demo,Pipeline
+OPP-0249,Catalyst Analytics - Growth Package,ACC-0047,CON-0167,REP-014,CMP-024,Closed Lost,75323,Growth Package,2024-02-14,2024-05-13,0,0,89,Requirements changed,Webinar,Send proposal,Omitted
+OPP-0250,Catalyst Group - Professional Suite,ACC-0039,CON-0134,REP-009,CMP-009,Negotiation,"$112,794",Professional Suite,2024-11-18,,75,12,37,,Organic Search,Schedule demo,Commit
+OPP-0251,Forge Enterprises - Growth Package,ACC-0089,CON-0312,REP-006,CMP-017,Closed Won,61170,Growth Package,2024-07-11,2024-12-24,100,0,166,,Cold Outreach,Send proposal,Closed
+OPP-0252,Vertex Technologies - Growth Package,ACC-0002,CON-0006,REP-014,CMP-009,Closed Won,187243,Growth Package,2023-09-02,2023-12-21,100,0,110,,Organic Search,Executive meeting,Closed
+OPP-0253,Amber Networks - Growth Package,ACC-0021,CON-0072,REP-014,CMP-025,Negotiation,18149,Growth Package,2023-02-02,,75,39,56,,Trade Show,Send proposal,Commit
+OPP-0254,Cortex Labs - Growth Package,ACC-0011,CON-0038,REP-005,CMP-006,Closed Lost,47104,Growth Package,2023-08-19,2024-02-12,0,0,177,Chose competitor,Trade Show,,Omitted
+OPP-0255,Slate Services - Professional Suite,ACC-0012,CON-0043,REP-013,CMP-017,proposal,61642,Professional Suite,2024-07-11,,50,40,21,,Content Download,Schedule demo,Best Case
+OPP-0256,Cipher AI - Professional Suite,ACC-0005,CON-0018,REP-018,CMP-030,Closed Lost,28984,Professional Suite,2023-01-18,2023-04-13,0%,0,85,Champion left company,Trade Show,POC setup,Omitted
+OPP-0257,Peak Capital - Enterprise Platform,ACC-0052,CON-0186,REP-015,CMP-004,Closed Won,73962,Enterprise Platform,2023-05-13,2023-10-15,100,0,155,,Cold Outreach,Schedule demo,Closed
+OPP-0258,Pinnacle Systems - Growth Package,ACC-0041,CON-0142,REP-013,CMP-028,Negotiation,29123,Growth Package,2024-09-14,,75,38,52,,Content Download,,Commit
+OPP-0259,Lumina Energy - Professional Suite,ACC-0044,CON-0155,REP-011,CMP-021,Prospecting,27452,Professional Suite,2024-01-12,,10,42,45,,Webinar,Technical review,Pipeline
+OPP-0260,Pinnacle Digital - Add-On: Integration,ACC-0073,CON-0261,REP-003,CMP-010,Proposal,28891,Add-On: Integration,2023-04-28,,50%,19,24,,Partner,Contract review,Best Case
+OPP-0261,Atlas Logistics - Add-On: Analytics,ACC-0080,CON-0281,REP-012,CMP-027,Proposal,111871,Add-On: Analytics,2024-12-07,,50,24,33,,Website,,Best Case
+OPP-0262,Stratos Analytics - Enterprise Platform,ACC-0115,CON-0403,REP-017,CMP-021,Negotiation,25534,Enterprise Platform,2023-03-18,,75,5,38,,Paid Search,Executive meeting,Commit
+OPP-0263,Vanguard Services - Enterprise Platform,ACC-0107,CON-0376,REP-012,CMP-017,Closed Won,217598,Enterprise Platform,2023-10-30,2024-01-06,100,0,68,,Trade Show,Send proposal,Closed
+OPP-0264,Vanguard Cloud - Growth Package,ACC-0102,CON-0354,REP-005,CMP-020,Pricing Discussion,22175,Growth Package,2024-10-07,,75,2,80,,Partner,Technical review,Commit
+OPP-0265,Catalyst Group - Starter Plan,ACC-0039,CON-0133,REP-002,CMP-007,Closed Won,46715,Starter Plan,2024-01-07,2024-03-21,100,0,74,,Paid Search,Technical review,Closed
+OPP-0266,Iron AI - Professional Suite,ACC-0095,CON-0334,REP-010,CMP-003,Closed Won,37658,Professional Suite,2023-01-10,2023-07-08,100,0,179,,Webinar,Contract review,Closed
+OPP-0267,Phoenix AI - Starter Plan,ACC-0038,CON-0131,REP-001,CMP-005,Prospecting,119492,Starter Plan,2023-09-14,,10,36,19,,Content Download,Technical review,Pipeline
+OPP-0268,Atlas Networks - Professional Suite,ACC-0046,CON-0163,REP-016,CMP-012,Closed Won,107720,Professional Suite,2024-08-19,2024-09-24,100,0,36,,Cold Outreach,Executive meeting,Closed
+OPP-0269,Slate Services - Enterprise Platform,ACC-0012,CON-0043,REP-005,CMP-025,Proposal,68298,Enterprise Platform,2023-06-07,,50,36,26,,Paid Search,Contract review,Best Case
+OPP-0270,Cobalt Networks - Growth Package,ACC-0103,CON-0357,REP-010,CMP-006,Closed Lost,108067,Growth Package,2023-09-26,2024-01-27,0,0,123,Timing not right,Trade Show,Reference call,Omitted
+OPP-0271,Forge Enterprises - Growth Package,ACC-0089,CON-0313,REP-006,CMP-008,Closed Won,26427,Growth Package,2024-03-13,2024-05-29,100,0,77,,Referral,Technical review,Closed
+OPP-0118,Orbit Analytics - Add-On: Analytics,ACC-0033,CON-0112,REP-001,CMP-019,Closed Won,301082,Add-On: Analytics,2023-11-25,2024-01-15,100,0,51,,Content Download,POC setup,Closed
+OPP-0081,Helix Global - Growth Package,ACC-0029,CON-0100,REP-007,CMP-018,Proposal,97232,Growth Package,2023-09-29,,50,34,72,,Website,Contract review,Best Case

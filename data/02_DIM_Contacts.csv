@@ -1,0 +1,428 @@
+ContactID,AccountID,First_Name,Last_Name,Title,Seniority_Level,Email,Phone,Department,Created_Date
+CON-0001,ACC-0001,Emily,Rivera,Marketing Specialist,Individual,emily.rivera@quantumtechnologies.com,+1-641-249-5000,Executive,2023-03-09
+CON-0002,ACC-0001,Debra,White,Sales Mgr,Manager,debra.white@quantumtechnologies.com,+1-379-180-7267,Procurement,2023-03-09
+CON-0003,ACC-0001,Amy,Howard,Sales Manager,Manager,amy.howard@quantumtechnologies.com,+1-437-572-5161,Product,2023-03-09
+CON-0004,ACC-0001,Mary,Reyes,Director of Sales,Director,mary.reyes@quantumtechnologies.com,+1-893-659-3588,Marketing,2023-03-09
+CON-0005,ACC-0002,Emma,Hill,Consultant,Individual,emma.hill@vertextechnologies.com,+1-634-806-5097,Product,2023-10-28
+CON-0006,ACC-0002,Betty,Roberts,Coordinator,Individual,betty.roberts@vertextechnologies.com,+1-694-209-4886,HR,2023-10-28
+CON-0007,ACC-0002,Pamela,Nguyen,Project Manager,Manager,pamela.nguyen@vertextechnologies.com,+1-502-122-7484,Finance,2023-10-28
+CON-0008,ACC-0002,Debra,Miller,CRO,C-Suite,debra.miller@vertextechnologies.com,+1-963-608-5689,Operations,2023-10-28
+CON-0009,ACC-0002,Amanda,Lewis,Project Manager,Manager,amanda.lewis@vertextechnologies.com,+1-394-735-5106,IT,2023-10-28
+CON-0010,ACC-0003,Samuel,Garcia,Marketing Specialist,Individual,samuel.garcia@peaknetworks.com,+1-651-134-6977,IT,2022-12-15
+CON-0011,ACC-0003,Emily,Adams,VP of Finance,VP,no email,+1-625-279-4289,IT,2022-12-15
+CON-0012,ACC-0004,Andrew,Perez,IT Manager,Manager,none,+1-693-925-5835,Engineering,2024-05-17
+CON-0013,ACC-0004,Cynthia,Martinez,Data Analyst,Individual,cynthia.martinez@vanguardgroup.com,+1-972-331-7511,Executive,2024-05-17
+CON-0014,ACC-0004,Ronald,Johnson,IT Manager,,ronald.johnson@vanguardgroup.com,+1-749-226-8451,Engineering,2024-05-17
+CON-0015,ACC-0004,Gregory,King,Product Manager,Manager,gregory.king@vanguardgroup.com,(590) 942-7086,Marketing,2024-05-17
+CON-0016,ACC-0005,Helen,Bailey,IT Manager,Manager,helen.bailey@cipherai.com,+1-824-326-2035,Product,2023-01-23
+CON-0017,ACC-0005,JOSHUA,Wood,Sales Representative,Individual,joshua.wood@cipherai.com,+1-319-243-1742,Sales,2023-01-23
+CON-0018,ACC-0005,Amy,Anderson,Director of IT,Director,amy.anderson@cipherai.com,+1-440-650-3222,HR,2023-01-23
+CON-0019,ACC-0006,Catherine,Cooper,Operations Manager,Manager,catherine.cooper@horizonservices.com,+1-801-860-3531,HR,2022-03-13
+CON-0020,ACC-0006,Gary,Ward,Operations Manager,Manager,gary.ward@horizonservices.com,486.133.7070,Operations,2022-03-13
+CON-0021,ACC-0006,Donald,Campbell,Marketing Manager,Manager,donald.campbell@horizonservices.com,+1-902-476-9920,Engineering,2022-03-13
+CON-0022,ACC-0006,Kimberly,Harris,VP of Sales,VP,kimberly.harris@horizonservices.com,+1-665-193-4475,Procurement,2022-03-13
+CON-0023,ACC-0006,Michael,Nelson,Data Analyst,Individual,michael.nelson@horizonservices.com,+1-328-905-4362,Marketing,2022-03-13
+CON-0024,ACC-0007,Sandra,Nelson,Account Manager,Manager,sandra.nelson@vertexcapital.com,+1-351-907-1046,Finance,2023-04-10
+CON-0025,ACC-0007,Christopher,Taylor,Business Analyst,Individual,christopher.taylor@vertexcapital.com,+1-456-917-3858,Marketing,2023-04-10
+CON-0026,ACC-0007,Patricia,Taylor,Marketing Manager,Manager,patricia.taylor@vertexcapital.com,+1-566-908-4898,Procurement,2023-04-10
+CON-0027,ACC-0008,Dorothy,Miller,CTO,C-Suite,dorothy.miller@luminacorp.com,+1-959-531-9619,Marketing,2023-07-01
+CON-0028,ACC-0008,Jacob,Edwards,Coordinator,Individual,jacob.edwards@luminacorp.com,+1-570-625-2786,Product,2023-07-01
+CON-0029,ACC-0008,Brandon,Garcia,Project Manager,Manager,brandon.garcia@luminacorp.com,(874) 633-5941,Product,2023-07-01
+CON-0030,ACC-0008,Patricia,Davis,Operations Manager,,patricia.davis@luminacorp.com,+1-611-536-2768,Product,2023-07-01
+CON-0031,ACC-0009,William,Adams,VP of Product,VP,william.adams@orbitcorp.com,+1-351-167-3067,Finance,2024-05-13
+CON-0032,ACC-0009,justin,Peterson,Project Manager,Manager,justin.peterson@orbitcorp.com,+1-532-490-9692,Finance,2024-05-13
+CON-0033,ACC-0009,Nicole,Parker,Marketing Manager,Manager,none,+1-918-217-4522,HR,2024-05-13
+CON-0034,ACC-0009,Sandra,Evans,IT Manager,Manager,sandra.evans@orbitcorp.com,+1-664-508-7815,Marketing,2024-05-13
+CON-0035,ACC-0009,Kenneth,Bennett,Director of Sales,Director,kenneth.bennett@orbitcorp.com,+1-583-256-8770,Marketing,2024-05-13
+CON-0036,ACC-0010,Barbara,Parker,Software Engineer,Individual,barbara.parker@pinnacledynamics.com,+1-962-856-7105,IT,2023-08-04
+CON-0037,ACC-0010,Emma,Bailey,Product Manager,Manager,emma.bailey@pinnacledynamics.com,+1-537-786-3002,HR,2023-08-04
+CON-0038,ACC-0011,Jason,Miller,Marketing Specialist,Individual,jason.miller@cortexlabs.com,+1-814-419-6761,Marketing,2022-09-10
+CON-0039,ACC-0011,Margaret,Martin,Project Manager,Manager,margaret.martin@cortexlabs.com,+1-693-329-2773,Engineering,2022-09-10
+CON-0040,ACC-0011,Melissa,Anderson,Coordinator,,melissa.anderson@cortexlabs.com,+1-485-687-4705,HR,2022-09-10
+CON-0041,ACC-0011,Helen,Ward,Consultant,Individual,helen.ward@cortexlabs.com,858.670.1430,Procurement,2022-09-10
+CON-0042,ACC-0012,Andrew,Flores,CFO,C-Suite,andrew.flores@slateservices.com,+1-559-106-3972,IT,2022-05-22
+CON-0043,ACC-0012,Stephanie,Rodriguez,Sales Mgr,Manager,stephanie.rodriguez@slateservices.com,+1-958-748-1502,Marketing,2022-05-22
+CON-0044,ACC-0012,Margaret,Carter,Sales Representative,Individual,margaret.carter@slateservices.com,+1-664-449-3578,Engineering,2022-05-22
+CON-0045,ACC-0012,Michelle,Reed,Director of HR,Director,michelle.reed@slateservices.com,+1-286-153-3549,IT,2022-05-22
+CON-0046,ACC-0013,Andrew,Cruz,Project Manager,Manager,andrew.cruz@ridgeglobal.com,+1-634-597-8242,HR,2023-03-09
+CON-0047,ACC-0013,Angela,Anderson,Director of Sales,Director,angela.anderson@ridgeglobal.com,+1-640-213-5640,Procurement,2023-03-09
+CON-0048,ACC-0014,DONNA,Garcia,Sales Manager,Manager,donna.garcia@ambersystems.com,+1-604-713-1897,Sales,2024-05-31
+CON-0049,ACC-0014,Margaret,Moore,Director of Engineering,Director,margaret.moore@ambersystems.com,14613966375,Marketing,2024-05-31
+CON-0050,ACC-0014,Catherine,Parker,CTO,C-Suite,catherine.parker@ambersystems.com,+1-332-489-9725,Operations,2024-05-31
+CON-0051,ACC-0014,Christine,Rivera,Mkt. Manager,Manager,christine.rivera@ambersystems.com,+1-606-982-1693,HR,2024-05-31
+CON-0052,ACC-0014,Elizabeth,Green,CRO,C-Suite,elizabeth.green@ambersystems.com,+1-639-687-7626,HR,2024-05-31
+CON-0053,ACC-0015,Robert,Adams,VP of Marketing,VP,robert.adams@apexcapital.com,+1-832-571-6928,Marketing,2023-03-22
+CON-0054,ACC-0015,Susan,Young,Operations Manager,Manager,susan.young@apexcapital.com,+1-803-510-9584,Marketing,2023-03-22
+CON-0055,ACC-0015,Donna,Baker,Sales Manager,Manager,,+1-541-897-3754,Marketing,2023-03-22
+CON-0056,ACC-0015,joseph,Ortiz,Product Manager,Manager,joseph.ortiz@apexcapital.com,+1-398-894-6724,Engineering,2023-03-22
+CON-0057,ACC-0016,Christopher,Allen,Director of Marketing,Director,christopher.allen@primeconsulting.com,+1-377-716-3504,Marketing,2023-06-04
+CON-0058,ACC-0016,Benjamin,Murphy,Director of Operations,Director,benjamin.murphy@primeconsulting.com,972.677.8354,Procurement,2023-06-04
+CON-0059,ACC-0016,Helen,Adams,Account Manager,,helen.adams@primeconsulting.com,+1-842-423-3473,Product,2023-06-04
+CON-0060,ACC-0017,Benjamin,Hill,Account Manager,,benjamin.hill@catalystventures.com,+1-481-705-1920,Engineering,2022-06-15
+CON-0061,ACC-0017,Donna,Reyes,Operations Manager,Manager,donna.reyes@catalystventures.com,+1-238-158-7041,Finance,2022-06-15
+CON-0062,ACC-0018,Barbara,Ward,Product Manager,Manager,barbara.ward@peakhealth.com,+1-719-493-8581,Procurement,2023-01-07
+CON-0063,ACC-0018,Jack,Garcia,Operations Manager,Manager,jack.garcia@peakhealth.com,+1-785-767-4084,Engineering,2023-01-07
+CON-0064,ACC-0019,LINDA,Edwards,Marketing Manager,Manager,linda.edwards@phoenixdynamics.com,+1-551-831-2381,Executive,2024-04-15
+CON-0065,ACC-0019,Jennifer,Young,Project Manager,Manager,jennifer.young@phoenixdynamics.com,+1-648-549-9586,Executive,2024-04-15
+CON-0066,ACC-0019,George,Mitchell,IT Manager,,george.mitchell@phoenixdynamics.com,+1-596-518-6543,Procurement,2024-04-15
+CON-0067,ACC-0019,Benjamin,Chavez,VP of Engineering,VP,benjamin.chavez@phoenixdynamics.com,+1-267-437-2548,Executive,2024-04-15
+CON-0068,ACC-0019,Paul,Allen,Project Manager,Manager,paul.allen@phoenixdynamics.com,+1-872-717-3463,Engineering,2024-04-15
+CON-0069,ACC-0020,Christopher,Hall,IT Manager,Manager,christopher.hall@summithealth.com,+1-871-815-7421,IT,2023-06-25
+CON-0070,ACC-0020,WILLIAM,Flores,Product Manager,Manager,william.flores@summithealth.com,+1-585-758-6381,IT,2023-06-25
+CON-0071,ACC-0021,Jason,Rogers,IT Manager,Manager,jason.rogers@ambernetworks.com,+1-218-471-6060,IT,2023-11-19
+CON-0072,ACC-0021,Carol,Morales,Data Analyst,Individual,carol.morales@ambernetworks.com,+1-431-240-3538,Marketing,2023-11-19
+CON-0073,ACC-0022,RICHARD,Cook,Coordinator,Individual,richard.cook@luminaconsulting.com,+1-752-955-9626,Sales,2023-08-26
+CON-0074,ACC-0022,Helen,Taylor,Product Manager,Manager,helen.taylor@luminaconsulting.com,(585) 257-3658,IT,2023-08-26
+CON-0075,ACC-0022,Helen,Perez,Consultant,Individual,helen.perez@luminaconsulting.com,+1-648-144-7731,Engineering,2023-08-26
+CON-0076,ACC-0022,Donald,Cruz,Product Manager,Manager,donald.cruz@luminaconsulting.com,+1-491-870-8355,Operations,2023-08-26
+CON-0077,ACC-0023,Jacob,Harris,Director of Sales,Director,jacob.harris@slatedynamics.com,+1-894-684-8218,Product,2022-02-02
+CON-0078,ACC-0023,Timothy,Cook,Business Analyst,Individual,timothy.cook@slatedynamics.com,+1-628-265-4271,Procurement,2022-02-02
+CON-0079,ACC-0023,Steven,Miller,VP of Finance,VP,steven.miller@slatedynamics.com,+1-692-995-7081,Executive,2022-02-02
+CON-0080,ACC-0024,Eric,Thomas,Marketing Specialist,Individual,eric.thomas@beaconsystems.com,+1-285-881-3626,Finance,2023-08-08
+CON-0081,ACC-0024,Angela,Jackson,Account Manager,Manager,angela.jackson@beaconsystems.com,+1-647-193-4637,Product,2023-08-08
+CON-0082,ACC-0025,Rebecca,Miller,Sales Representative,Individual,rebecca.miller@ironglobal.com,+1-714-482-4862,HR,2023-03-18
+CON-0083,ACC-0025,MELISSA,Lewis,Software Engineer,Individual,melissa.lewis@ironglobal.com,526.201.6493,IT,2023-03-18
+CON-0084,ACC-0025,Paul,Stewart,VP of Finance,VP,paul.stewart@ironglobal.com,+1-342-877-8685,Product,2023-03-18
+CON-0085,ACC-0025,William,Williams,IT Manager,Manager,william.williams@ironglobal.com,+1-420-955-3449,Executive,2023-03-18
+CON-0086,ACC-0026,Paul,Walker,VP of Engineering,VP,paul.walker@ciphernetworks.com,3241484906,HR,2022-12-14
+CON-0087,ACC-0026,Helen,Collins,Marketing Manager,Manager,helen.collins@ciphernetworks.com,(313) 956-9189,Procurement,2022-12-14
+CON-0088,ACC-0026,Benjamin,Rogers,Product Manager,Manager,benjamin.rogers@ciphernetworks.com,+1-447-835-3352,Finance,2022-12-14
+CON-0089,ACC-0026,Brandon,Rivera,Sales Manager,Manager,brandon.rivera@ciphernetworks.com,+1-784-526-4068,Marketing,2022-12-14
+CON-0090,ACC-0026,George,Rodriguez,Product Manager,,george.rodriguez@ciphernetworks.com,+1-757-619-9316,Executive,2022-12-14
+CON-0091,ACC-0027,Jacob,Garcia,Project Manager,Manager,jacob.garcia@catalystdynamics.com,+1-596-482-5155,Sales,2022-09-13
+CON-0092,ACC-0027,David,Hall,Sales Manager,Manager,david.hall@catalystdynamics.com,+1-950-772-2698,Procurement,2022-09-13
+CON-0093,ACC-0028,Amanda,Cooper,VP of Engineering,VP,amanda.cooper@summitconsulting.com,(858) 279-8612,Product,2022-04-06
+CON-0094,ACC-0028,Sarah,Rodriguez,Project Manager,Manager,sarah.rodriguez@summitconsulting.com,+1-994-568-1605,Finance,2022-04-06
+CON-0095,ACC-0028,Betty,Garcia,Director of Sales,Director,betty.garcia@summitconsulting.com,+1-517-627-7524,Executive,2022-04-06
+CON-0096,ACC-0028,John,Chavez,Sales Manager,Manager,,+1-492-465-1783,Engineering,2022-04-06
+CON-0097,ACC-0029,Melissa,Parker,VP of Operations,VP,melissa.parker@helixglobal.com,(961) 550-7334,Engineering,2023-02-04
+CON-0098,ACC-0029,amy,Murphy,Marketing Specialist,Individual,amy.murphy@helixglobal.com,+1-731-373-2353,HR,2023-02-04
+CON-0099,ACC-0029,Nicole,White,VP of Product,VP,,+1-500-428-2680,Marketing,2023-02-04
+CON-0100,ACC-0029,Emily,Flores,Director of Operations,Director,emily.flores@helixglobal.com,+1-817-834-7981,IT,2023-02-04
+CON-0101,ACC-0030,Jennifer,Rivera,Product Manager,Manager,jennifer.rivera@zenithenergy.com,+1-645-381-1939,Marketing,2022-10-31
+CON-0102,ACC-0030,Stephanie,Campbell,Product Manager,Manager,stephanie.campbell@zenithenergy.com,+1-967-795-3621,Sales,2022-10-31
+CON-0103,ACC-0030,Nicole,Gray,VP of Operations,VP,nicole.gray@zenithenergy.com,+1-235-229-2101,Operations,2022-10-31
+CON-0104,ACC-0030,George,Campbell,Sales Representative,Individual,george.campbell@zenithenergy.com,17801333513,Product,2022-10-31
+CON-0105,ACC-0030,Melissa,Cruz,Coordinator,Individual,melissa.cruz@zenithenergy.com,+1-278-687-3255,Executive,2022-10-31
+CON-0106,ACC-0031,Katherine,Scott,Sales Manager,Manager,katherine.scott@velocitysolutions.com,+1-316-126-4048,Product,2023-05-04
+CON-0107,ACC-0031,Brenda,Thomas,IT Manager,Manager,brenda.thomas@velocitysolutions.com,+1-993-366-8311,Operations,2023-05-04
+CON-0108,ACC-0031,Paul,Morales,Data Analyst,Individual,paul.morales@velocitysolutions.com,+1-325-238-2213,Product,2023-05-04
+CON-0109,ACC-0031,Carolyn,Cruz,Director of IT,Director,carolyn.cruz@velocitysolutions.com,+1-898-965-6236,Engineering,2023-05-04
+CON-0110,ACC-0032,Emily,Hill,Account Manager,Manager,emily.hill@ridgesoftware.com,+1-361-828-3852,Engineering,2023-11-23
+CON-0111,ACC-0032,Jessica,Sanchez,Account Manager,Manager,jessica.sanchez@ridgesoftware.com,+1-342-342-9094,Sales,2023-11-23
+CON-0112,ACC-0033,Melissa,Reyes,Account Manager,Manager,melissa.reyes@orbitanalytics.com,(764) 232-2412,Marketing,2022-03-25
+CON-0113,ACC-0033,Carolyn,Morris,Director of HR,Director,carolyn.morris@orbitanalytics.com,+1-620-887-7708,Procurement,2022-03-25
+CON-0114,ACC-0033,Kenneth,Chavez,VP of Sales,VP,kenneth.chavez@orbitanalytics.com,+1-660-577-9476,Engineering,2022-03-25
+CON-0115,ACC-0033,Stephen,Brooks,VP of Product,VP,stephen.brooks@orbitanalytics.com,386.886.3114,HR,2022-03-25
+CON-0116,ACC-0034,Eric,Martin,Marketing Specialist,,eric.martin@helixcapital.com,+1-368-265-6286,Operations,2022-11-18
+CON-0117,ACC-0034,Eric,Torres,Director of Engineering,Director,eric.torres@helixcapital.com,+1-280-356-4216,Executive,2022-11-18
+CON-0118,ACC-0035,Joshua,Ward,VP of Product,VP,joshua.ward@orbitinnovations.com,+1-295-614-3762,Procurement,2022-03-16
+CON-0119,ACC-0035,Karen,Perez,Consultant,Individual,karen.perez@orbitinnovations.com,+1-839-837-6531,Procurement,2022-03-16
+CON-0120,ACC-0035,Patricia,Hernandez,CEO,C-Suite,patricia.hernandez@orbitinnovations.com,+1-856-889-5336,Operations,2022-03-16
+CON-0121,ACC-0035,Rebecca,Richardson,Consultant,Individual,rebecca.richardson@orbitinnovations.com,+1-231-609-9938,Finance,2022-03-16
+CON-0122,ACC-0036,Debra,Phillips,IT Manager,Manager,debra.phillips@apexconsulting.com,(664) 174-1981,IT,2022-09-29
+CON-0123,ACC-0036,Kathleen,Reyes,Sales Manager,Manager,kathleen.reyes@apexconsulting.com,+1-548-721-3353,Engineering,2022-09-29
+CON-0124,ACC-0036,Kenneth,Hall,Sales Representative,,kenneth.hall@apexconsulting.com,+1-333-878-7070,Executive,2022-09-29
+CON-0125,ACC-0036,Kenneth,Walker,Operations Manager,Manager,kenneth.walker@apexconsulting.com,+1-325-373-8366,Operations,2022-09-29
+CON-0126,ACC-0037,Emily,Roberts,VP of Product,VP,emily.roberts@nexusdigital.com,+1-628-354-3616,Engineering,2023-07-11
+CON-0127,ACC-0037,patrick,Green,Data Analyst,,patrick.green@nexusdigital.com,+1-981-263-9163,Executive,2023-07-11
+CON-0128,ACC-0037,Donna,Murphy,Mktg Manager,Manager,donna.murphy@nexusdigital.com,+1-292-502-9281,Product,2023-07-11
+CON-0129,ACC-0038,Amanda,Miller,Director of IT,Director,amanda.miller@phoenixai.com,+1-488-606-8710,Finance,2023-11-11
+CON-0130,ACC-0038,Susan,Parker,Sales Manager,Manager,susan.parker@phoenixai.com,470.844.6992,HR,2023-11-11
+CON-0131,ACC-0038,Stephanie,Miller,Product Manager,Manager,stephanie.miller@phoenixai.com,+1-775-299-6939,Executive,2023-11-11
+CON-0132,ACC-0039,Nicholas,Edwards,VP of Product,VP,nicholas.edwards@catalystgroup.com,+1-486-945-2946,IT,2023-09-12
+CON-0133,ACC-0039,Ronald,Mitchell,Coordinator,Individual,ronald.mitchell@catalystgroup.com,+1-547-671-6990,IT,2023-09-12
+CON-0134,ACC-0039,Angela,Phillips,Director of HR,,angela.phillips@catalystgroup.com,+1-241-146-1637,IT,2023-09-12
+CON-0135,ACC-0039,Jacob,Gutierrez,Sales Representative,Individual,jacob.gutierrez@catalystgroup.com,+1-352-720-9446,IT,2023-09-12
+CON-0136,ACC-0040,Kenneth,Lee,Sales Representative,Individual,kenneth.lee@velocityengineering.com,+1-831-857-5902,Procurement,2024-05-16
+CON-0137,ACC-0040,Angela,Morgan,Director of Operations,Director,angela.morgan@velocityengineering.com,+1-925-676-5911,Product,2024-05-16
+CON-0138,ACC-0040,Melissa,Nelson,Consultant,Individual,melissa.nelson@velocityengineering.com,+1-312-526-6040,Sales,2024-05-16
+CON-0139,ACC-0040,Dorothy,Wood,Account Manager,Manager,dorothy.wood@velocityengineering.com,+1-994-692-4728,Sales,2024-05-16
+CON-0140,ACC-0041,Benjamin,Richardson,Director of Engineering,Director,benjamin.richardson@pinnaclesystems.com,+1-589-251-4968,Sales,2023-10-15
+CON-0141,ACC-0041,Rachel,Anderson,Sales Manager,Manager,rachel.anderson@pinnaclesystems.com,2195516139,HR,2023-10-15
+CON-0142,ACC-0041,Frank,Clark,Director of Operations,Director,frank.clark@pinnaclesystems.com,+1-713-893-8726,Sales,2023-10-15
+CON-0143,ACC-0041,Eric,Clark,Business Analyst,Individual,eric.clark@pinnaclesystems.com,+1-532-778-8837,Executive,2023-10-15
+CON-0144,ACC-0041,Daniel,Collins,Product Manager,Manager,daniel.collins@pinnaclesystems.com,+1-550-659-6804,Finance,2023-10-15
+CON-0145,ACC-0042,ashley,Scott,Director of HR,Director,ashley.scott@zenithcorp.com,505.330.5876,Finance,2023-12-09
+CON-0146,ACC-0042,Frank,Morales,Marketing Specialist,Individual,frank.morales@zenithcorp.com,+1-691-457-5480,Finance,2023-12-09
+CON-0147,ACC-0042,Gregory,Cooper,VP of Operations,VP,gregory.cooper@zenithcorp.com,+1-604-938-6654,IT,2023-12-09
+CON-0148,ACC-0042,Paul,Hernandez,Director of Sales,Director,paul.hernandez@zenithcorp.com,+1-652-771-5201,Product,2023-12-09
+CON-0149,ACC-0042,Jonathan,Wright,Director of HR,Director,jonathan.wright@zenithcorp.com,(912) 378-3249,Marketing,2023-12-09
+CON-0150,ACC-0043,Christine,Ortiz,Marketing Director,Director,christine.ortiz@stellarservices.com,+1-853-338-1860,Marketing,2022-11-12
+CON-0151,ACC-0043,Carolyn,Stewart,Marketing Manager,Manager,carolyn.stewart@stellarservices.com,+1-897-889-3252,Sales,2022-11-12
+CON-0152,ACC-0043,Charles,Evans,Consultant,Individual,charles.evans@stellarservices.com,687.588.4267,Finance,2022-11-12
+CON-0153,ACC-0044,Linda,Lopez,Director of Product,Director,linda.lopez@luminaenergy.com,+1-787-337-9767,Sales,2022-12-29
+CON-0154,ACC-0044,Daniel,Turner,Coordinator,Individual,daniel.turner@luminaenergy.com,+1-380-137-7504,Product,2022-12-29
+CON-0155,ACC-0044,Catherine,Nguyen,Director of IT,Director,no email,+1-209-405-2758,Engineering,2022-12-29
+CON-0156,ACC-0044,Samuel,Cooper,Director of HR,Director,samuel.cooper@luminaenergy.com,+1-705-237-9261,Product,2022-12-29
+CON-0157,ACC-0045,Joseph,Nelson,Director of Marketing,Director,joseph.nelson@slatenetworks.com,+1-948-569-5215,IT,2024-04-10
+CON-0158,ACC-0045,Carol,Nguyen,CRO,,carol.nguyen@slatenetworks.com,+1-890-875-4164,IT,2024-04-10
+CON-0159,ACC-0045,Samantha,Phillips,Account Manager,Manager,samantha.phillips@slatenetworks.com,+1-637-627-6372,Marketing,2024-04-10
+CON-0160,ACC-0045,Richard,White,Sales Manager,Manager,richard.white@slatenetworks.com,+1-688-431-5064,Sales,2024-04-10
+CON-0161,ACC-0046,Laura,Wright,IT Manager,Manager,laura.wright@atlasnetworks.com,+1-509-696-1187,Finance,2024-03-17
+CON-0162,ACC-0046,Frank,Walker,Marketing Manager,Manager,frank.walker@atlasnetworks.com,+1-883-221-8625,Finance,2024-03-17
+CON-0163,ACC-0046,Debra,Cook,Director of Product,Director,debra.cook@atlasnetworks.com,+1-988-418-2923,Finance,2024-03-17
+CON-0164,ACC-0046,Mark,Lewis,Sales Manager,Manager,mark.lewis@atlasnetworks.com,6892568454,Procurement,2024-03-17
+CON-0165,ACC-0047,Stephen,Stewart,Account Manager,Manager,stephen.stewart@catalystanalytics.com,+1-750-921-4578,Operations,2024-04-20
+CON-0166,ACC-0047,Scott,Hernandez,Product Manager,Manager,scott.hernandez@catalystanalytics.com,+1-657-640-6927,Marketing,2024-04-20
+CON-0167,ACC-0047,Joseph,Davis,Coordinator,Individual,joseph.davis@catalystanalytics.com,+1-760-617-4312,Procurement,2024-04-20
+CON-0168,ACC-0047,lisa,Adams,Account Manager,Manager,lisa.adams@catalystanalytics.com,+1-732-552-2904,Operations,2024-04-20
+CON-0169,ACC-0048,Angela,Edwards,VP of Sales,VP,angela.edwards@pulsedynamics.com,+1-664-235-9409,HR,2022-10-13
+CON-0170,ACC-0048,Linda,Bailey,Operations Manager,Manager,linda.bailey@pulsedynamics.com,+1-888-926-6049,Sales,2022-10-13
+CON-0171,ACC-0048,James,Ramirez,Product Manager,Manager,james.ramirez@pulsedynamics.com,+1-274-146-7941,Engineering,2022-10-13
+CON-0172,ACC-0048,Anna,Davis,Software Engineer,Individual,anna.davis@pulsedynamics.com,+1-683-132-5703,HR,2022-10-13
+CON-0173,ACC-0048,Sarah,Chavez,Director of Product,,sarah.chavez@pulsedynamics.com,8615307135,HR,2022-10-13
+CON-0174,ACC-0049,Timothy,Carter,Software Engineer,Individual,N/A,+1-899-777-9835,IT,2022-04-29
+CON-0175,ACC-0049,Brian,Thomas,Sales Manager,Manager,brian.thomas@cipherventures.com,+1-750-502-9664,IT,2022-04-29
+CON-0176,ACC-0049,Mark,Smith,Coordinator,Individual,mark.smith@cipherventures.com,+1-223-405-8585,Executive,2022-04-29
+CON-0177,ACC-0049,timothy,Robinson,Sales Manager,Manager,timothy.robinson@cipherventures.com,+1-671-454-3541,Finance,2022-04-29
+CON-0178,ACC-0049,patrick,Anderson,Director of IT,Director,patrick.anderson@cipherventures.com,8765291256,Operations,2022-04-29
+CON-0179,ACC-0050,Scott,Jones,VP of Operations,VP,,+1-812-788-1797,Operations,2023-06-08
+CON-0180,ACC-0050,Stephanie,Cruz,Data Analyst,Individual,stephanie.cruz@cobaltinnovations.com,+1-752-322-1924,IT,2023-06-08
+CON-0181,ACC-0050,Emily,Robinson,Account Manager,,emily.robinson@cobaltinnovations.com,+1-949-689-6224,Procurement,2023-06-08
+CON-0182,ACC-0051,Christopher,James,Director of HR,Director,christopher.james@quantumanalytics.com,+1-426-523-5923,Finance,2024-04-05
+CON-0183,ACC-0051,Emma,Thompson,VP of Finance,VP,emma.thompson@quantumanalytics.com,+1-895-537-9120,Sales,2024-04-05
+CON-0184,ACC-0051,Samuel,Bennett,Sales Representative,Individual,samuel.bennett@quantumanalytics.com,+1-737-426-7821,HR,2024-04-05
+CON-0185,ACC-0051,Timothy,White,VP of Product,VP,timothy.white@quantumanalytics.com,+1-684-346-4692,Finance,2024-04-05
+CON-0186,ACC-0052,Linda,Bailey,Sales Representative,Individual,linda.bailey@peakcapital.com,+1-626-670-9683,IT,2023-11-12
+CON-0187,ACC-0052,Steven,Clark,IT Manager,Manager,steven.clark@peakcapital.com,+1-862-180-8369,Engineering,2023-11-12
+CON-0188,ACC-0052,Patrick,Harris,Vice President of Sales,VP,patrick.harris@peakcapital.com,+1-474-486-1647,Marketing,2023-11-12
+CON-0189,ACC-0053,Emma,Bennett,Business Analyst,Individual,emma.bennett@beaconai.com,+1-422-590-4422,Engineering,2023-02-23
+CON-0190,ACC-0053,Mary,Ramirez,Director of Marketing,Director,mary.ramirez@beaconai.com,+1-959-220-8846,Operations,2023-02-23
+CON-0191,ACC-0053,Alexander,Clark,Operations Manager,Manager,alexander.clark@beaconai.com,+1-445-665-6269,Finance,2023-02-23
+CON-0192,ACC-0054,Katherine,Rivera,IT Manager,Manager,katherine.rivera@cortexanalytics.com,+1-467-468-9401,Product,2022-06-28
+CON-0193,ACC-0054,patrick,Stewart,Account Manager,Manager,patrick.stewart@cortexanalytics.com,+1-527-308-7073,Engineering,2022-06-28
+CON-0194,ACC-0054,Larry,Lewis,Project Manager,Manager,larry.lewis@cortexanalytics.com,+1-349-116-5272,Executive,2022-06-28
+CON-0195,ACC-0054,Justin,Turner,Marketing Specialist,Individual,justin.turner@cortexanalytics.com,+1-356-300-6404,Operations,2022-06-28
+CON-0196,ACC-0054,Ashley,Murphy,Product Manager,Manager,ashley.murphy@cortexanalytics.com,870.801.6530,Finance,2022-06-28
+CON-0197,ACC-0055,Samuel,Morales,Sales Representative,Individual,samuel.morales@sterlingcloud.com,+1-372-850-6770,IT,2024-03-15
+CON-0198,ACC-0055,Anna,Morales,VP of Marketing,VP,anna.morales@sterlingcloud.com,+1-755-757-1962,Executive,2024-03-15
+CON-0199,ACC-0055,Elizabeth,Bennett,CEO,C-Suite,elizabeth.bennett@sterlingcloud.com,+1-982-106-7756,IT,2024-03-15
+CON-0200,ACC-0055,Sandra,Rodriguez,Consultant,Individual,sandra.rodriguez@sterlingcloud.com,+1-354-109-4583,Executive,2024-03-15
+CON-0201,ACC-0055,Linda,Richardson,Project Manager,Manager,linda.richardson@sterlingcloud.com,+1-882-731-8916,Product,2024-03-15
+CON-0202,ACC-0056,Stephen,Evans,CEO,C-Suite,stephen.evans@cobaltai.com,+1-217-642-5501,Executive,2024-03-26
+CON-0203,ACC-0056,Robert,Cook,Coordinator,Individual,robert.cook@cobaltai.com,+1-914-790-8054,IT,2024-03-26
+CON-0204,ACC-0057,Shirley,Martin,Data Analyst,,shirley.martin@primecapital.com,+1-396-734-9625,Finance,2024-02-09
+CON-0205,ACC-0057,Andrew,Gomez,Software Engineer,Individual,andrew.gomez@primecapital.com,+1-582-515-8520,Procurement,2024-02-09
+CON-0206,ACC-0058,Mark,Hill,Consultant,Individual,mark.hill@orbitcapital.com,+1-282-769-1519,Marketing,2023-05-02
+CON-0207,ACC-0058,Timothy,Peterson,Operations Manager,Manager,timothy.peterson@orbitcapital.com,+1-257-752-1154,IT,2023-05-02
+CON-0208,ACC-0058,Sharon,Chavez,VP of Engineering,VP,sharon.chavez@orbitcapital.com,+1-779-978-2562,Executive,2023-05-02
+CON-0209,ACC-0059,Frank,Reed,Director of Operations,Director,frank.reed@sterlinghealth.com,+1-477-147-2218,Finance,2023-01-29
+CON-0210,ACC-0059,Larry,James,Software Engineer,Individual,larry.james@sterlinghealth.com,+1-383-970-6152,Sales,2023-01-29
+CON-0211,ACC-0060,Carolyn,Gomez,Marketing Manager,Manager,carolyn.gomez@nimbusanalytics.com,(506) 266-4939,Procurement,2024-04-03
+CON-0212,ACC-0060,Deborah,Gray,Business Analyst,Individual,deborah.gray@nimbusanalytics.com,+1-539-493-3292,Marketing,2024-04-03
+CON-0213,ACC-0060,Brian,Miller,Marketing Manager,,brian.miller@nimbusanalytics.com,+1-647-337-2245,Engineering,2024-04-03
+CON-0214,ACC-0061,Michelle,Brown,Consultant,Individual,michelle.brown@crestconsulting.com,(479) 902-8381,Product,2023-04-21
+CON-0215,ACC-0061,Stephen,Carter,Director of Operations,Director,stephen.carter@crestconsulting.com,390.796.7227,Marketing,2023-04-21
+CON-0216,ACC-0061,Emily,Young,Consultant,Individual,emily.young@crestconsulting.com,+1-275-184-5390,IT,2023-04-21
+CON-0217,ACC-0061,Samantha,Martin,Project Manager,Manager,samantha.martin@crestconsulting.com,+1-598-424-6909,Marketing,2023-04-21
+CON-0218,ACC-0061,Donna,Cruz,VP of Engineering,VP,donna.cruz@crestconsulting.com,+1-979-376-2674,IT,2023-04-21
+CON-0219,ACC-0062,Laura,Bailey,Director of HR,Director,laura.bailey@crestservices.com,+1-724-517-2692,Sales,2023-07-16
+CON-0220,ACC-0062,Stephen,Lopez,VP of Product,VP,stephen.lopez@crestservices.com,+1-812-903-6315,HR,2023-07-16
+CON-0221,ACC-0063,Deborah,Hernandez,Director of Product,Director,deborah.hernandez@fluxcorp.com,772.348.9537,IT,2023-06-18
+CON-0222,ACC-0063,Lisa,Moore,IT Manager,,lisa.moore@fluxcorp.com,+1-508-374-9079,IT,2023-06-18
+CON-0223,ACC-0064,kimberly,Turner,Director of Sales,Director,kimberly.turner@nimbusventures.com,+1-695-901-2260,Engineering,2022-11-24
+CON-0224,ACC-0064,Ashley,Watson,Director of Operations,Director,ashley.watson@nimbusventures.com,+1-808-731-4203,Product,2022-11-24
+CON-0225,ACC-0065,James,Gomez,VP of Engineering,VP,james.gomez@peaksystems.com,(835) 489-6399,Product,2023-02-22
+CON-0226,ACC-0065,Katherine,Kim,Director of Marketing,Director,katherine.kim@peaksystems.com,+1-507-428-4290,Product,2023-02-22
+CON-0227,ACC-0066,Ronald,Green,Director of Sales,Director,ronald.green@beaconservices.com,+1-952-811-9044,Procurement,2023-08-22
+CON-0228,ACC-0066,Michelle,Carter,Marketing Specialist,Individual,michelle.carter@beaconservices.com,+1-602-473-2865,Procurement,2023-08-22
+CON-0229,ACC-0066,Anna,White,Director of Product,Director,anna.white@beaconservices.com,(986) 663-1440,Product,2023-08-22
+CON-0230,ACC-0066,Anthony,Cruz,Coordinator,Individual,anthony.cruz@beaconservices.com,+1-498-951-2133,HR,2023-08-22
+CON-0231,ACC-0067,Joshua,Walker,VP of Engineering,VP,joshua.walker@novahealth.com,+1-874-257-7932,HR,2024-05-23
+CON-0232,ACC-0067,Scott,Morris,VP of Product,VP,scott.morris@novahealth.com,+1-610-647-9300,HR,2024-05-23
+CON-0233,ACC-0067,George,Morgan,Product Manager,Manager,george.morgan@novahealth.com,+1-853-187-2791,Operations,2024-05-23
+CON-0234,ACC-0067,Amanda,Perez,Project Manager,Manager,amanda.perez@novahealth.com,+1-827-145-7547,Engineering,2024-05-23
+CON-0235,ACC-0067,sharon,Wilson,Software Engineer,Individual,sharon.wilson@novahealth.com,+1-300-364-4637,Executive,2024-05-23
+CON-0236,ACC-0068,Ronald,Reyes,Account Manager,Manager,ronald.reyes@helixservices.com,+1-895-702-9199,IT,2023-03-23
+CON-0237,ACC-0068,Patricia,Morris,Director of IT,Director,patricia.morris@helixservices.com,+1-502-525-2406,Marketing,2023-03-23
+CON-0238,ACC-0068,Janet,Jackson,Marketing Specialist,Individual,janet.jackson@helixservices.com,+1-519-451-8460,Operations,2023-03-23
+CON-0239,ACC-0069,Richard,Cruz,Director of Product,Director,richard.cruz@nimbustechnologies.com,+1-913-563-6225,Marketing,2022-05-11
+CON-0240,ACC-0069,Alexander,Anderson,Director of IT,Director,alexander.anderson@nimbustechnologies.com,+1-551-763-2791,IT,2022-05-11
+CON-0241,ACC-0069,Jack,Young,Business Analyst,Individual,jack.young@nimbustechnologies.com,+1-378-665-3623,Engineering,2022-05-11
+CON-0242,ACC-0069,Cynthia,Robinson,Account Manager,,cynthia.robinson@nimbustechnologies.com,+1-614-744-4022,IT,2022-05-11
+CON-0243,ACC-0069,Sharon,Gomez,Marketing Manager,Manager,sharon.gomez@nimbustechnologies.com,+1-955-728-4232,Product,2022-05-11
+CON-0244,ACC-0070,alexander,Ramirez,Sales Manager,Manager,alexander.ramirez@sterlingservices.com,+1-485-870-2025,Procurement,2022-05-19
+CON-0245,ACC-0070,Jonathan,White,VP of Engineering,VP,jonathan.white@sterlingservices.com,+1-533-301-8496,Marketing,2022-05-19
+CON-0246,ACC-0070,Gary,Ortiz,Director of Product,Director,gary.ortiz@sterlingservices.com,+1-520-711-7367,Procurement,2022-05-19
+CON-0247,ACC-0070,Joseph,Hall,IT Manager,Manager,joseph.hall@sterlingservices.com,(668) 732-3826,Finance,2022-05-19
+CON-0248,ACC-0070,Emma,Hernandez,Consultant,Individual,emma.hernandez@sterlingservices.com,+1-337-420-2931,Operations,2022-05-19
+CON-0249,ACC-0071,Melissa,Jackson,VP of Product,VP,melissa.jackson@onyxcorp.com,+1-597-528-3258,Procurement,2024-06-19
+CON-0250,ACC-0071,Nancy,Morales,Project Manager,Manager,nancy.morales@onyxcorp.com,+1-750-810-3838,Executive,2024-06-19
+CON-0251,ACC-0071,Paul,Moore,Director of Marketing,Director,paul.moore@onyxcorp.com,+1-522-962-8389,Procurement,2024-06-19
+CON-0252,ACC-0071,Amanda,Johnson,VP of Operations,VP,amanda.johnson@onyxcorp.com,+1-339-299-7290,Executive,2024-06-19
+CON-0253,ACC-0072,GARY,Turner,Project Manager,Manager,gary.turner@stratosinnovations.com,+1-654-600-3740,Marketing,2023-07-07
+CON-0254,ACC-0072,Mark,Nguyen,Marketing Manager,,mark.nguyen@stratosinnovations.com,+1-481-330-9808,Finance,2023-07-07
+CON-0255,ACC-0072,Ryan,Reed,Director of Product,Director,ryan.reed@stratosinnovations.com,+1-991-884-9115,Executive,2023-07-07
+CON-0256,ACC-0072,Pamela,Anderson,IT Manager,,pamela.anderson@stratosinnovations.com,+1-993-656-7010,Executive,2023-07-07
+CON-0257,ACC-0072,Jennifer,Cruz,Business Analyst,Individual,jennifer.cruz@stratosinnovations.com,+1-423-535-2677,Operations,2023-07-07
+CON-0258,ACC-0073,John,Edwards,Marketing Specialist,Individual,john.edwards@pinnacledigital.com,+1-556-982-2425,Product,2022-07-24
+CON-0259,ACC-0073,Jessica,Walker,Data Analyst,Individual,jessica.walker@pinnacledigital.com,9557026744,Procurement,2022-07-24
+CON-0260,ACC-0073,Lisa,Ward,Sales Manager,Manager,lisa.ward@pinnacledigital.com,+1-411-933-4390,Sales,2022-07-24
+CON-0261,ACC-0073,Jonathan,Scott,Product Manager,Manager,jonathan.scott@pinnacledigital.com,+1-751-272-6302,Finance,2022-07-24
+CON-0262,ACC-0074,Angela,Gray,Account Manager,Manager,angela.gray@novaai.com,+1-297-238-7743,Sales,2023-04-22
+CON-0263,ACC-0074,Katherine,Taylor,Consultant,Individual,katherine.taylor@novaai.com,+1-335-355-3396,Engineering,2023-04-22
+CON-0264,ACC-0074,Gregory,Gomez,Sales Representative,Individual,gregory.gomez@novaai.com,(345) 691-5402,HR,2023-04-22
+CON-0265,ACC-0074,Elizabeth,Brooks,Account Manager,Manager,elizabeth.brooks@novaai.com,+1-987-195-7600,Executive,2023-04-22
+CON-0266,ACC-0075,Melissa,Collins,Operations Manager,Manager,melissa.collins@zenithhealth.com,+1-535-695-1040,Marketing,2022-04-21
+CON-0267,ACC-0075,Ryan,Brooks,Consultant,Individual,ryan.brooks@zenithhealth.com,+1-914-466-2037,Executive,2022-04-21
+CON-0268,ACC-0075,Jason,Ramirez,Operations Manager,Manager,jason.ramirez@zenithhealth.com,+1-474-430-5646,Engineering,2022-04-21
+CON-0269,ACC-0075,Thomas,Reed,Account Manager,Manager,thomas.reed@zenithhealth.com,+1-696-907-6631,Sales,2022-04-21
+CON-0270,ACC-0076,Ryan,Williams,Vice President of Sales,VP,ryan.williams@cobalttechnologies.com,13615518479,Sales,2022-07-23
+CON-0271,ACC-0076,Jason,Sanchez,Consultant,,jason.sanchez@cobalttechnologies.com,+1-335-765-5945,IT,2022-07-23
+CON-0272,ACC-0077,George,Allen,VP of Sales,VP,george.allen@summitcloud.com,+1-580-780-3711,Sales,2024-03-26
+CON-0273,ACC-0077,Donna,Robinson,Operations Manager,Manager,donna.robinson@summitcloud.com,+1-871-193-2559,Sales,2024-03-26
+CON-0274,ACC-0077,Elizabeth,Taylor,Director of HR,,elizabeth.taylor@summitcloud.com,+1-431-631-8291,Sales,2024-03-26
+CON-0275,ACC-0077,Carol,Thomas,CIO,C-Suite,carol.thomas@summitcloud.com,+1-632-810-3165,Product,2024-03-26
+CON-0276,ACC-0078,Barbara,Wilson,"Director, IT",Director,barbara.wilson@ironenergy.com,+1-520-476-5902,IT,2022-12-16
+CON-0277,ACC-0078,Sarah,Chavez,Project Manager,Manager,sarah.chavez@ironenergy.com,+1-346-170-9691,Procurement,2022-12-16
+CON-0278,ACC-0079,Lisa,Cruz,IT Manager,Manager,lisa.cruz@apexnetworks.com,+1-939-318-3480,HR,2023-03-22
+CON-0279,ACC-0079,Jeffrey,Ramirez,Marketing Manager,Manager,jeffrey.ramirez@apexnetworks.com,+1-302-243-3017,Procurement,2023-03-22
+CON-0280,ACC-0080,Jason,Green,Account Manager,Manager,jason.green@atlaslogistics.com,+1-343-353-5537,Marketing,2024-04-25
+CON-0281,ACC-0080,SCOTT,Kim,Director of Product,Director,scott.kim@atlaslogistics.com,+1-822-391-1439,Finance,2024-04-25
+CON-0282,ACC-0080,Nicole,Rogers,Director of Marketing,Director,nicole.rogers@atlaslogistics.com,+1-965-501-5842,Sales,2024-04-25
+CON-0283,ACC-0080,Donald,Murphy,Sales Representative,Individual,donald.murphy@atlaslogistics.com,+1-315-346-9185,Procurement,2024-04-25
+CON-0284,ACC-0080,Mary,Campbell,VP of Engineering,VP,mary.campbell@atlaslogistics.com,+1-335-496-7895,Engineering,2024-04-25
+CON-0285,ACC-0081,Elizabeth,Williams,Business Analyst,Individual,elizabeth.williams@cortexdynamics.com,+1-269-114-5295,Operations,2023-08-07
+CON-0286,ACC-0081,Linda,Gomez,CRO,C-Suite,no email,+1-493-743-9209,HR,2023-08-07
+CON-0287,ACC-0081,Stephanie,Hernandez,Project Manager,Manager,stephanie.hernandez@cortexdynamics.com,17496503501,Finance,2023-08-07
+CON-0288,ACC-0082,Angela,Clark,Director of Engineering,Director,angela.clark@sterlingcapital.com,+1-359-649-6353,HR,2022-12-30
+CON-0289,ACC-0082,katherine,Chavez,Marketing Manager,Manager,katherine.chavez@sterlingcapital.com,+1-517-815-8167,Operations,2022-12-30
+CON-0290,ACC-0083,Sharon,Anderson,Director of Operations,Director,sharon.anderson@zenithpartners.com,+1-826-723-1901,Finance,2022-07-15
+CON-0291,ACC-0083,Raymond,Thompson,Marketing Manager,Manager,raymond.thompson@zenithpartners.com,12128243248,Sales,2022-07-15
+CON-0292,ACC-0084,Brian,Gutierrez,Product Manager,Manager,brian.gutierrez@horizondynamics.com,+1-938-365-3735,Engineering,2023-05-18
+CON-0293,ACC-0084,Andrew,Thomas,VP of Sales,VP,andrew.thomas@horizondynamics.com,+1-543-926-8034,Finance,2023-05-18
+CON-0294,ACC-0084,Dorothy,Kelly,Project Manager,Manager,dorothy.kelly@horizondynamics.com,+1-278-608-8457,Executive,2023-05-18
+CON-0295,ACC-0085,Larry,Perez,VP of Engineering,VP,larry.perez@fluxenergy.com,(361) 361-2685,Procurement,2023-01-13
+CON-0296,ACC-0085,Joseph,Robinson,Project Manager,Manager,joseph.robinson@fluxenergy.com,+1-721-102-1721,Sales,2023-01-13
+CON-0297,ACC-0085,Jacob,Campbell,Director of Operations,Director,jacob.campbell@fluxenergy.com,+1-353-283-1579,Executive,2023-01-13
+CON-0298,ACC-0085,Carolyn,Wood,Sales Representative,Individual,carolyn.wood@fluxenergy.com,+1-429-429-5067,HR,2023-01-13
+CON-0299,ACC-0086,Elizabeth,Kelly,Director of Sales,Director,elizabeth.kelly@sparkservices.com,+1-322-614-1862,IT,2023-04-10
+CON-0300,ACC-0086,Eric,Garcia,Director of Operations,Director,eric.garcia@sparkservices.com,+1-270-998-8620,Finance,2023-04-10
+CON-0301,ACC-0086,Donna,Adams,Software Engineer,Individual,donna.adams@sparkservices.com,+1-766-567-1130,Engineering,2023-04-10
+CON-0302,ACC-0086,Larry,Hill,Director of Product,Director,larry.hill@sparkservices.com,+1-837-348-8600,Engineering,2023-04-10
+CON-0303,ACC-0087,Betty,Cooper,Coordinator,Individual,betty.cooper@vanguardenterprises.com,+1-451-254-1104,HR,2024-02-20
+CON-0304,ACC-0087,Anna,Hall,CMO,,anna.hall@vanguardenterprises.com,+1-910-998-1157,Engineering,2024-02-20
+CON-0305,ACC-0087,Raymond,Carter,CIO,C-Suite,raymond.carter@vanguardenterprises.com,+1-955-844-6038,Marketing,2024-02-20
+CON-0306,ACC-0087,Donald,Turner,Director of Operations,Director,donald.turner@vanguardenterprises.com,+1-261-245-5584,Marketing,2024-02-20
+CON-0307,ACC-0087,Sandra,Gutierrez,COO,C-Suite,sandra.gutierrez@vanguardenterprises.com,(917) 481-8511,Marketing,2024-02-20
+CON-0308,ACC-0088,Samantha,Gomez,Marketing Manager,Manager,samantha.gomez@atlaslabs.com,+1-806-681-2020,HR,2022-04-13
+CON-0309,ACC-0088,Thomas,Walker,IT Manager,Manager,thomas.walker@atlaslabs.com,+1-467-971-6161,HR,2022-04-13
+CON-0310,ACC-0089,Andrew,Robinson,Director of IT,Director,andrew.robinson@forgeenterprises.com,+1-407-239-2785,IT,2022-02-25
+CON-0311,ACC-0089,Laura,Reyes,VP of Engineering,VP,laura.reyes@forgeenterprises.com,+1-616-223-9780,Engineering,2022-02-25
+CON-0312,ACC-0089,Anthony,Edwards,Marketing Specialist,Individual,anthony.edwards@forgeenterprises.com,+1-674-371-2964,Marketing,2022-02-25
+CON-0313,ACC-0089,Debra,Hill,Director of Engineering,Director,debra.hill@forgeenterprises.com,+1-921-813-1660,Operations,2022-02-25
+CON-0314,ACC-0090,Carolyn,Young,VP of Engineering,VP,carolyn.young@slateenterprises.com,605.625.1802,Finance,2023-08-11
+CON-0315,ACC-0090,Daniel,Brown,Director of Operations,Director,daniel.brown@slateenterprises.com,+1-663-669-5093,Marketing,2023-08-11
+CON-0316,ACC-0090,Sarah,Thomas,Marketing Manager,Manager,sarah.thomas@slateenterprises.com,2639504641,IT,2023-08-11
+CON-0317,ACC-0090,Stephanie,Mitchell,Director of Product,Director,stephanie.mitchell@slateenterprises.com,+1-845-760-2376,Procurement,2023-08-11
+CON-0318,ACC-0091,Elizabeth,Williams,Software Engineer,Individual,elizabeth.williams@titanglobal.com,+1-402-761-8265,IT,2023-05-05
+CON-0319,ACC-0091,Kevin,Thomas,VP of Sales,VP,kevin.thomas@titanglobal.com,+1-672-151-3752,Procurement,2023-05-05
+CON-0320,ACC-0091,Patrick,Gomez,Operations Manager,Manager,patrick.gomez@titanglobal.com,+1-230-491-7990,IT,2023-05-05
+CON-0321,ACC-0091,Nancy,Scott,IT Manager,,nancy.scott@titanglobal.com,6562521567,Procurement,2023-05-05
+CON-0322,ACC-0092,amy,Evans,Product Manager,Manager,amy.evans@quantummedia.com,+1-690-162-2437,Finance,2023-07-31
+CON-0323,ACC-0092,REBECCA,Sanchez,Project Manager,Manager,rebecca.sanchez@quantummedia.com,+1-738-355-9907,Sales,2023-07-31
+CON-0324,ACC-0092,Carolyn,Rivera,Sales Representative,Individual,carolyn.rivera@quantummedia.com,+1-757-900-8940,Engineering,2023-07-31
+CON-0325,ACC-0093,Nancy,Brown,IT Manager,Manager,nancy.brown@phoenixsystems.com,+1-811-324-1480,Finance,2023-09-26
+CON-0326,ACC-0093,Jacob,Ortiz,VP of Engineering,VP,jacob.ortiz@phoenixsystems.com,+1-985-698-4813,IT,2023-09-26
+CON-0327,ACC-0093,Raymond,Walker,VP of Engineering,VP,raymond.walker@phoenixsystems.com,+1-746-935-1916,Operations,2023-09-26
+CON-0328,ACC-0093,Deborah,Rivera,Account Manager,Manager,deborah.rivera@phoenixsystems.com,+1-377-280-4875,Procurement,2023-09-26
+CON-0329,ACC-0094,Rachel,Rivera,Business Analyst,Individual,rachel.rivera@pulsehealth.com,+1-228-820-6761,Procurement,2022-11-09
+CON-0330,ACC-0094,Larry,Harris,Account Manager,Manager,larry.harris@pulsehealth.com,+1-704-655-6063,IT,2022-11-09
+CON-0331,ACC-0094,Barbara,Davis,Sales Manager,Manager,barbara.davis@pulsehealth.com,+1-816-324-1326,Executive,2022-11-09
+CON-0332,ACC-0094,Kevin,Ward,Sales Manager,Manager,kevin.ward@pulsehealth.com,333.448.3907,Engineering,2022-11-09
+CON-0333,ACC-0095,Emma,Jackson,CIO,,emma.jackson@ironai.com,+1-313-966-9622,Engineering,2022-03-25
+CON-0334,ACC-0095,Melissa,James,Sales Representative,Individual,melissa.james@ironai.com,+1-800-203-6514,Finance,2022-03-25
+CON-0335,ACC-0096,Charles,Parker,VP of Finance,VP,charles.parker@primedynamics.com,+1-698-764-6198,IT,2023-04-27
+CON-0336,ACC-0096,Brenda,Ward,Coordinator,Individual,,+1-565-328-3872,HR,2023-04-27
+CON-0337,ACC-0096,Frank,Nguyen,Dir. of Marketing,Director,frank.nguyen@primedynamics.com,+1-381-846-1029,Procurement,2023-04-27
+CON-0338,ACC-0096,Larry,Jones,Sales Manager,Manager,larry.jones@primedynamics.com,+1-816-425-4619,Procurement,2023-04-27
+CON-0339,ACC-0097,Christopher,Nelson,Consultant,Individual,christopher.nelson@titansolutions.com,+1-279-343-6682,Engineering,2022-09-28
+CON-0340,ACC-0097,Barbara,Bennett,Director of Product,Director,barbara.bennett@titansolutions.com,+1-946-443-8317,Sales,2022-09-28
+CON-0341,ACC-0098,Frank,Rodriguez,Director of Sales,,frank.rodriguez@cobaltcapital.com,+1-462-905-2770,Sales,2022-09-30
+CON-0342,ACC-0098,Jeffrey,Turner,CTO,C-Suite,jeffrey.turner@cobaltcapital.com,+1-623-604-7204,Engineering,2022-09-30
+CON-0343,ACC-0098,Richard,Morris,Account Manager,Manager,richard.morris@cobaltcapital.com,+1-791-766-4695,IT,2022-09-30
+CON-0344,ACC-0098,John,Nguyen,Marketing Manager,,john.nguyen@cobaltcapital.com,+1-526-367-2715,Marketing,2022-09-30
+CON-0345,ACC-0099,Timothy,Lee,Director of Product,Director,timothy.lee@stellarsystems.com,+1-276-660-2525,Engineering,2023-04-25
+CON-0346,ACC-0099,Brandon,Morris,Project Manager,Manager,brandon.morris@stellarsystems.com,+1-231-541-3703,Procurement,2023-04-25
+CON-0347,ACC-0099,Charles,Miller,Software Engineer,Individual,charles.miller@stellarsystems.com,+1-539-310-4112,HR,2023-04-25
+CON-0348,ACC-0099,Patrick,Cooper,IT Manager,Manager,patrick.cooper@stellarsystems.com,+1-876-388-5872,Operations,2023-04-25
+CON-0349,ACC-0100,Pamela,Peterson,CIO,C-Suite,pamela.peterson@phoenixengineering.com,+1-702-257-1893,Engineering,2022-02-10
+CON-0350,ACC-0100,Barbara,Nguyen,CIO,C-Suite,barbara.nguyen@phoenixengineering.com,+1-877-740-8869,Operations,2022-02-10
+CON-0351,ACC-0101,Lisa,Brooks,CFO,C-Suite,lisa.brooks@prismlogistics.com,+1-283-584-2892,Finance,2022-01-22
+CON-0352,ACC-0101,Jacob,Morales,Consultant,Individual,jacob.morales@prismlogistics.com,+1-471-193-9914,HR,2022-01-22
+CON-0353,ACC-0102,Timothy,Mitchell,Sales Manager,Manager,timothy.mitchell@vanguardcloud.com,+1-656-145-5313,Product,2022-07-05
+CON-0354,ACC-0102,Mark,Wright,Product Manager,Manager,mark.wright@vanguardcloud.com,(263) 254-2584,Marketing,2022-07-05
+CON-0355,ACC-0102,Anna,Evans,Account Manager,Manager,anna.evans@vanguardcloud.com,+1-803-332-1999,HR,2022-07-05
+CON-0356,ACC-0103,Debra,Stewart,Business Analyst,Individual,debra.stewart@cobaltnetworks.com,+1-441-587-5896,Marketing,2022-11-25
+CON-0357,ACC-0103,Carolyn,Jones,Product Manager,Manager,carolyn.jones@cobaltnetworks.com,+1-784-629-3415,Marketing,2022-11-25
+CON-0358,ACC-0103,Laura,Thompson,Data Analyst,Individual,laura.thompson@cobaltnetworks.com,+1-416-927-4157,IT,2022-11-25
+CON-0359,ACC-0103,William,Parker,CTO,C-Suite,william.parker@cobaltnetworks.com,+1-842-251-5225,Engineering,2022-11-25
+CON-0360,ACC-0103,David,Lopez,Sales Representative,Individual,david.lopez@cobaltnetworks.com,+1-769-506-6343,Finance,2022-11-25
+CON-0361,ACC-0104,Mary,Richardson,Business Analyst,Individual,mary.richardson@catalystcorp.com,+1-735-900-7874,Marketing,2022-04-01
+CON-0362,ACC-0104,Christopher,Reed,Product Manager,Manager,christopher.reed@catalystcorp.com,+1-796-876-2641,Marketing,2022-04-01
+CON-0363,ACC-0104,Richard,Torres,Account Manager,Manager,richard.torres@catalystcorp.com,+1-748-452-7732,Finance,2022-04-01
+CON-0364,ACC-0104,Gary,Kelly,Product Manager,Manager,gary.kelly@catalystcorp.com,+1-684-138-3821,Finance,2022-04-01
+CON-0365,ACC-0104,Helen,Cox,Project Manager,Manager,helen.cox@catalystcorp.com,+1-910-511-1635,HR,2022-04-01
+CON-0366,ACC-0105,Michael,Stewart,IT Manager,Manager,michael.stewart@cortexinnovations.com,+1-581-120-6535,Finance,2023-07-10
+CON-0367,ACC-0105,Gary,Gonzalez,Director of Engineering,Director,gary.gonzalez@cortexinnovations.com,+1-433-237-5923,Product,2023-07-10
+CON-0368,ACC-0105,Michelle,Wright,Consultant,Individual,michelle.wright@cortexinnovations.com,+1-626-719-2462,Operations,2023-07-10
+CON-0369,ACC-0105,Edward,Morales,Account Manager,Manager,edward.morales@cortexinnovations.com,+1-728-988-7126,Sales,2023-07-10
+CON-0370,ACC-0106,Alexander,Cook,VP of Operations,VP,alexander.cook@onyxnetworks.com,+1-338-899-9589,Procurement,2022-07-28
+CON-0371,ACC-0106,matthew,Sanchez,CIO,C-Suite,matthew.sanchez@onyxnetworks.com,12593551541,Product,2022-07-28
+CON-0372,ACC-0106,George,Sanchez,VP of Engineering,VP,george.sanchez@onyxnetworks.com,5779438605,Executive,2022-07-28
+CON-0373,ACC-0107,Jessica,Brown,Sales Manager,Manager,jessica.brown@vanguardservices.com,+1-581-600-8308,IT,2023-10-08
+CON-0374,ACC-0107,Jacob,Ramos,Business Analyst,Individual,jacob.ramos@vanguardservices.com,+1-558-452-3679,Finance,2023-10-08
+CON-0375,ACC-0107,Frank,Lopez,Marketing Specialist,Individual,frank.lopez@vanguardservices.com,+1-228-495-1813,IT,2023-10-08
+CON-0376,ACC-0107,margaret,Lewis,Consultant,Individual,margaret.lewis@vanguardservices.com,+1-430-793-4387,Finance,2023-10-08
+CON-0377,ACC-0107,Angela,Williams,Account Manager,Manager,angela.williams@vanguardservices.com,+1-999-885-1145,Product,2023-10-08
+CON-0378,ACC-0108,Scott,Johnson,Sls Manager,Manager,scott.johnson@amberenergy.com,+1-458-722-6004,Finance,2022-08-19
+CON-0379,ACC-0108,Timothy,Hall,Operations Manager,Manager,timothy.hall@amberenergy.com,+1-458-323-8646,Finance,2022-08-19
+CON-0380,ACC-0108,Helen,Gomez,Product Manager,Manager,helen.gomez@amberenergy.com,+1-304-107-9380,Engineering,2022-08-19
+CON-0381,ACC-0109,Susan,Morris,Director of IT,Director,susan.morris@quantumconsulting.com,+1-544-383-6327,Finance,2022-10-07
+CON-0382,ACC-0109,Carolyn,Wood,Director of Sales,Director,none,+1-392-253-9475,Operations,2022-10-07
+CON-0383,ACC-0109,Scott,Phillips,Consultant,Individual,scott.phillips@quantumconsulting.com,+1-527-797-3292,Sales,2022-10-07
+CON-0384,ACC-0109,Emily,King,Operations Manager,Manager,emily.king@quantumconsulting.com,614.497.1578,Procurement,2022-10-07
+CON-0385,ACC-0110,Carolyn,Lewis,Director of Product,Director,carolyn.lewis@helixmedia.com,+1-747-753-8794,Engineering,2023-09-06
+CON-0386,ACC-0110,LISA,James,Product Manager,Manager,lisa.james@helixmedia.com,+1-385-400-2599,Product,2023-09-06
+CON-0387,ACC-0110,Dorothy,Bailey,VP of Marketing,VP,dorothy.bailey@helixmedia.com,+1-896-443-2463,Operations,2023-09-06
+CON-0388,ACC-0111,Donna,Turner,Director of Engineering,Director,donna.turner@ridgelogistics.com,+1-539-480-5269,Procurement,2023-06-04
+CON-0389,ACC-0111,Jessica,Stewart,Director of IT,Director,jessica.stewart@ridgelogistics.com,+1-849-697-2166,Product,2023-06-04
+CON-0390,ACC-0111,Nicholas,Thomas,Coordinator,Individual,nicholas.thomas@ridgelogistics.com,+1-897-490-9680,Finance,2023-06-04
+CON-0391,ACC-0111,Karen,Moore,Sales Manager,Manager,karen.moore@ridgelogistics.com,+1-550-519-8496,IT,2023-06-04
+CON-0392,ACC-0112,Nancy,Hernandez,Sales Representative,Individual,nancy.hernandez@vanguardmedia.com,+1-540-746-3897,Engineering,2023-05-17
+CON-0393,ACC-0112,James,Edwards,IT Manager,Manager,james.edwards@vanguardmedia.com,+1-414-879-3762,Procurement,2023-05-17
+CON-0394,ACC-0112,Gary,Lopez,Data analyst,Individual,gary.lopez@vanguardmedia.com,+1-829-544-8035,HR,2023-05-17
+CON-0395,ACC-0112,Kathleen,Roberts,Marketing Manager,Manager,kathleen.roberts@vanguardmedia.com,+1-238-646-4267,Engineering,2023-05-17
+CON-0396,ACC-0113,Shirley,Harris,Software Engineer,Individual,shirley.harris@stellarconsulting.com,+1-892-104-5076,Operations,2022-11-26
+CON-0397,ACC-0113,Brian,Flores,Sales Manager,Manager,brian.flores@stellarconsulting.com,+1-305-492-9246,Procurement,2022-11-26
+CON-0398,ACC-0114,Jennifer,Hill,Director of Sales,Director,jennifer.hill@forgeengineering.com,+1-666-845-9524,Procurement,2023-04-30
+CON-0399,ACC-0114,Sharon,Moore,IT Manager,Manager,N/A,+1-701-467-4087,IT,2023-04-30
+CON-0400,ACC-0114,Stephanie,Williams,Data Analyst,Individual,stephanie.williams@forgeengineering.com,+1-429-844-3149,Operations,2023-04-30
+CON-0401,ACC-0114,Emma,Cook,Data analyst,Individual,emma.cook@forgeengineering.com,+1-326-475-1612,HR,2023-04-30
+CON-0402,ACC-0115,Helen,Miller,Business Analyst,Individual,helen.miller@stratosanalytics.com,2497772771,Sales,2022-05-10
+CON-0403,ACC-0115,Joseph,Turner,COO,C-Suite,joseph.turner@stratosanalytics.com,+1-589-226-9966,Finance,2022-05-10
+CON-0404,ACC-0115,Karen,Clark,Project Manager,Manager,karen.clark@stratosanalytics.com,+1-902-745-1152,Finance,2022-05-10
+CON-0405,ACC-0115,richard,James,Product Manager,Manager,richard.james@stratosanalytics.com,+1-476-737-3247,HR,2022-05-10
+CON-0406,ACC-0116,Helen,Thomas,IT Manager,Manager,helen.thomas@ridgecloud.com,+1-316-903-2741,Product,2023-04-13
+CON-0407,ACC-0116,Betty,King,Director of Engineering,Director,betty.king@ridgecloud.com,(735) 306-6864,HR,2023-04-13
+CON-0408,ACC-0117,Stephen,Murphy,Marketing Director,Director,stephen.murphy@apexlogistics.com,+1-904-592-6416,Operations,2022-09-29
+CON-0409,ACC-0117,Christine,Lopez,CEO,,christine.lopez@apexlogistics.com,+1-787-785-9095,IT,2022-09-29
+CON-0410,ACC-0117,Angela,Martinez,Consultant,Individual,angela.martinez@apexlogistics.com,+1-940-203-5192,Operations,2022-09-29
+CON-0411,ACC-0117,Emily,King,Operations Manager,Manager,emily.king@apexlogistics.com,+1-251-202-3862,Sales,2022-09-29
+CON-0412,ACC-0118,Gregory,Green,Operations Manager,Manager,gregory.green@vectorventures.com,+1-956-218-2556,Sales,2023-10-04
+CON-0413,ACC-0118,Sarah,James,CMO,C-Suite,sarah.james@vectorventures.com,3744366857,Product,2023-10-04
+CON-0414,ACC-0118,Andrew,Lopez,Marketing Specialist,Individual,andrew.lopez@vectorventures.com,+1-550-287-2865,HR,2023-10-04
+CON-0415,ACC-0118,Ryan,Wright,Account Manager,,ryan.wright@vectorventures.com,+1-594-806-8835,HR,2023-10-04
+CON-0416,ACC-0119,Rachel,Davis,VP of Marketing,VP,rachel.davis@nimbusservices.com,+1-306-526-8908,Procurement,2023-03-21
+CON-0417,ACC-0119,Nancy,Ward,Operations Manager,Manager,nancy.ward@nimbusservices.com,+1-997-467-1472,IT,2023-03-21
+CON-0418,ACC-0119,Gary,Anderson,Operations Manager,Manager,gary.anderson@nimbusservices.com,+1-651-147-2037,Finance,2023-03-21
+CON-0419,ACC-0120,Gregory,Ortiz,CIO,C-Suite,gregory.ortiz@catalysthealth.com,+1-961-690-4669,Engineering,2022-02-17
+CON-0420,ACC-0120,Frank,Richardson,Marketing Manager,Manager,frank.richardson@catalysthealth.com,+1-643-777-5072,Product,2022-02-17
+CON-0421,ACC-0120,Gregory,Chavez,Director of Operations,Director,none,+1-352-959-1894,Sales,2022-02-17
+CON-0422,ACC-0120,Charles,Cook,Account Manager,Manager,charles.cook@catalysthealth.com,+1-680-972-9123,IT,2022-02-17
+CON-0236,ACC-0068,Ronald,Reyes,Account Manager,Manager,ronald.reyes@helixservices.com,+1-895-702-9199,IT,2023-03-23
+CON-0081,ACC-0024,Angela,Jackson,Account Manager,Manager,angela.jackson@beaconsystems.com,+1-647-193-4637,Product,2023-08-08
+CON-0274,ACC-0077,Elizabeth,Taylor,Director of HR,,elizabeth.taylor@summitcloud.com,+1-431-631-8291,Sales,2024-03-26
+CON-0255,ACC-0072,Ryan,Reed,Director of Product,Director,ryan.reed@stratosinnovations.com,+1-991-884-9115,Executive,2023-07-07
+CON-0052,ACC-0014,Elizabeth,Green,CRO,C-Suite,elizabeth.green@ambersystems.com,+1-639-687-7626,HR,2024-05-31

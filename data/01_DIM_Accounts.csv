@@ -1,0 +1,124 @@
+AccountID,Account_Name,Industry,Employee_Count,Annual_Revenue,Region,Office_Location,Account_Tier,Created_Date,Website
+ACC-0001,Quantum Technologies,Manufacturing,501-1000,150445000.0,North America - East,Sydney,Enterprise,2023-03-09,www.quantumtechnologies.com
+ACC-0002,Vertex Technologies,Manufacturing,1-50,2774000.0,North America - East,Sydney,Enterprise,2023-10-28,www.vertextechnologies.com
+ACC-0003,Peak Networks,Professional Services,51-200,7007000.0,North America - East,London,SMB,2022-12-15,www.peaknetworks.com
+ACC-0004,Vanguard Group,Government,51-200,8059000.0,North America - East,Berlin,Enterprise,2024-05-17,www.vanguardgroup.com
+ACC-0005,Cipher AI,Technology,51-200,15135000.0,LATAM,San Francisco,SMB,01/23/2023,www.cipherai.com
+ACC-0006,Horizon Services,Media & Entertainment,51 - 200,"$13,133,000",EMEA,Austin,Enterprise,2022-03-13,www.horizonservices.com
+ACC-0007,Vertex Capital,Retail,51-200,19734000.0,North America - West,San Francisco,Mid-Market,2023-04-10,www.vertexcapital.com
+ACC-0008,Lumina Corp,,51-200,14063000.0,North America - East,Austin,Mid-Market,2023-07-01,www.luminacorp.com
+ACC-0009,Orbit Corp,Retail,201-500,99057000.0,LATAM,Singapore,SMB,2024-05-13,www.orbitcorp.com
+ACC-0010,Pinnacle Dynamics,Government,1001-5000,767815000.0,EMEA,San Francisco,Mid-Market,2023-08-04,www.pinnacledynamics.com
+ACC-0011,Cortex Labs,Energy,501-1000,448107000.0,APAC,London,Mid-Market,09-10-2022,www.cortexlabs.com
+ACC-0012,Slate Services,Professional Services,51-200,9712000.0,LATAM,Berlin,Mid-Market,05/22/2022,www.slateservices.com
+ACC-0013,Ridge Global,Technology,1-50,4375000.0,North America - West,London,SMB,2023-03-09,www.ridgeglobal.com
+ACC-0014,Amber Systems,Professional Services,51-200,19930000.0,LATAM,São Paulo,SMB,2024-05-31,www.ambersystems.com
+ACC-0015,APEX CAPITAL,Media & Entertainment,501-1000,448155000.0,EMEA,Chicago,Enterprise,2023-03-22,www.apexcapital.com
+ACC-0016,Prime Consulting,Transportation,1-50,4441000.0,emea,Sydney,SMB,2023-06-04,www.primeconsulting.com
+ACC-0017,Catalyst Ventures,Media & Entertainment,51-200,11138000.0,North America - West,London,Mid-Market,2022-06-15,www.catalystventures.com
+ACC-0018,Peak Health,Pharma,5000+,505433000.0,EMEA,Toronto,Enterprise,2023-01-07,www.peakhealth.com
+ACC-0019,Phoenix Dynamics,Pharma,1-50,"$3,053,000",North America - East,San Francisco,SMB,2024-04-15,www.phoenixdynamics.com
+ACC-0020,Summit Health,Financial Services,201-500,21555000.0,APAC,Sydney,Enterprise,2023-06-25,www.summithealth.com
+ACC-0021,Amber Networks,Pharma,5000+,5623313000.0,North America - West,São Paulo,Mid-Market,2023-11-19,www.ambernetworks.com
+ACC-0022,Lumina Consulting,Telecommunications,1001-5000,417808000.0,North America - West,San Francisco,Mid-Market,2023-08-26,www.luminaconsulting.com
+ACC-0023,Slate Dynamics,Technology,201-500,16389000.0,North America - East,Singapore,Enterprise,2022-02-02,www.slatedynamics.com
+ACC-0024,Beacon Systems,Retail,201-500,70208000.0,North America - West,Sydney,Enterprise,2023-08-08,www.beaconsystems.com
+ACC-0025,Iron Global,Telecommunications,51-200,16535000.0,NA-West,San Francisco,Enterprise,18-03-2023,www.ironglobal.com
+ACC-0026,Cipher Networks,Non-Profit,201-500,75617000.0,North America - East,New York,Mid-Market,2022-12-14,www.ciphernetworks.com
+ACC-0027,Catalyst Dynamics,Real Estate,51-200,10075000.0,APAC,London,Mid-Market,2022-09-13,www.catalystdynamics.com
+ACC-0028,Summit Consulting,Non-Profit,1001 - 5000,1190586000.0,North America - East,Sydney,SMB,2022-04-06,www.summitconsulting.com
+ACC-0029,Helix Global,Non-Profit,201-500,46094000.0,North America - East,London,Mid-Market,2023-02-04,www.helixglobal.com
+ACC-0030,Zenith Energy,Retail,501-1000,240353000.0,LATAM,Toronto,Enterprise,2022-10-31,www.zenithenergy.com
+ACC-0031,Velocity Solutions,Real Estate,201-500,15486000.0,EMEA,New York,Enterprise,2023-05-04,www.velocitysolutions.com
+ACC-0032,Ridge Software,Real Estate,51-200,3442000.0,North America - West,San Francisco,Mid-Market,2023-11-23,www.ridgesoftware.com
+ACC-0033,Orbit Analytics,Pharma,1-50,3064000.0,LATAM,Austin,Enterprise,2022-03-25,www.orbitanalytics.com
+ACC-0034,Helix Capital,Real Estate,201-500,38473000.0,Emea,Singapore,SMB,2022-11-18,www.helixcapital.com
+ACC-0035,orbit innovations,Media & Entertainment,51-200,"$13,619,000",Asia Pacific,Chicago,SMB,2022-03-16,www.orbitinnovations.com
+ACC-0036,Apex Consulting,Professional Services,201-500,99649000.0,NA East,Sydney,Mid-Market,09-29-2022,www.apexconsulting.com
+ACC-0037,Nexus Digital,Pharma,1001-5000,639712000.0,EMEA,London,Mid-Market,2023-07-11,www.nexusdigital.com
+ACC-0038,PHOENIX AI,Government,5000+,6712775000.0,NA-East,Sydney,Mid-Market,2023-11-11,www.phoenixai.com
+ACC-0039,Catalyst Group,Pharma,51-200,3927000.0,LATAM,London,Mid-Market,2023-09-12,www.catalystgroup.com
+ACC-0040,  Velocity Engineering  ,Media & Entertainment,51-200,"$13,416,000",EMEA,Sydney,Mid-Market,2024-05-16,www.velocityengineering.com
+ACC-0041,Pinnacle Systems,Non-Profit,200-500,34901000.0,North America - East,Chicago,SMB,2023-10-15,www.pinnaclesystems.com
+ACC-0042,Zenith Corp,Real Estate,501-1000,367550000.0,LATAM,New York,Enterprise,2023-12-09,www.zenithcorp.com
+ACC-0043,Stellar Services,Education,1-50,3121000.0,North America - West,Berlin,Enterprise,2022-11-12,www.stellarservices.com
+ACC-0044,Lumina Energy,Technology,5000+,9039784000.0,North America - West,Singapore,SMB,2022-12-29,www.luminaenergy.com
+ACC-0045,Slate Networks,Transportation,5000+,1968257000.0,North America - West,London,SMB,2024-04-10,www.slatenetworks.com
+ACC-0046,Atlas Networks,Transportation,1-50,"$4,660,000",APAC,Singapore,Mid-Market,17-03-2024,www.atlasnetworks.com
+ACC-0047,Catalyst Analytics,Non-Profit,1001-5000,1047242000.0,North America West,Toronto,Mid-Market,2024-04-20,www.catalystanalytics.com
+ACC-0048,Pulse Dynamics,Manufacturing,1-50,2293000.0,EMEA,San Francisco,SMB,2022-10-13,www.pulsedynamics.com
+ACC-0049,Cipher Ventures,Media & Entertainment,201-500,98303000.0,LATAM,Chicago,SMB,2022-04-29,www.cipherventures.com
+ACC-0050,Cobalt Innovations,Professional Services,1 - 50,2456000.0,EMEA,Berlin,Mid-Market,2023-06-08,www.cobaltinnovations.com
+ACC-0051,Quantum Analytics,Manufacturing,1001 - 5000,658501000.0,APAC,New York,Mid-Market,2024-04-05,www.quantumanalytics.com
+ACC-0052,PEAK CAPITAL,Unknown,501-1000,381667000.0,North America - West,Chicago,Mid-Market,2023-11-12,www.peakcapital.com
+ACC-0053,Beacon AI,Non-Profit,51-200,"$4,243,000",EMEA,Sydney,Mid-Market,2023-02-23,www.beaconai.com
+ACC-0054,Cortex Analytics,Real Estate,501-1000,107280000.0,APAC,Berlin,SMB,2022-06-28,www.cortexanalytics.com
+ACC-0055,Sterling Cloud,Real Estate,51-200,17007000.0,Europe/ME/Africa,São Paulo,Mid-Market,2024-03-15,www.sterlingcloud.com
+ACC-0056,  Cobalt AI  ,Telecommunications,501-1000,248804000.0,North America - West,Sydney,Mid-Market,2024-03-26,www.cobaltai.com
+ACC-0057,Prime Capital,Real Estate,1-50,3487000.0,latam,Chicago,Enterprise,2024-02-09,www.primecapital.com
+ACC-0058,Orbit Capital,Unknown,51-200,5584000.0,North America - East,New York,Mid-Market,2023-05-02,www.orbitcapital.com
+ACC-0059,  Sterling Health  ,,1-50,"$4,488,000",LATAM,Singapore,SMB,2023-01-29,www.sterlinghealth.com
+ACC-0060,Nimbus Analytics,Media & Entertainment,51-200,14377000.0,North America East,Berlin,Mid-Market,2024-04-03,www.nimbusanalytics.com
+ACC-0061,Crest Consulting,Manufacturing,1 - 50,4629000.0,North America - East,Toronto,Enterprise,2023-04-21,www.crestconsulting.com
+ACC-0062,Crest Services,n/a,201-500,90228000.0,Latin America,Sydney,Mid-Market,2023-07-16,www.crestservices.com
+ACC-0063,Flux Corp,N/A,501-1000,"$252,531,000",North America - West,São Paulo,SMB,2023-06-18,www.fluxcorp.com
+ACC-0064,NIMBUS VENTURES,Telecommunications,51-200,3395000.0,Europe/ME/Africa,Singapore,Mid-Market,2022-11-24,www.nimbusventures.com
+ACC-0065,Peak Systems,Manufacturing,1-50,2224000.0,North America - West,Singapore,Enterprise,2023-02-22,www.peaksystems.com
+ACC-0066,Beacon Services,Technology,201-500,28615000.0,APAC,Berlin,SMB,2023-08-22,www.beaconservices.com
+ACC-0067,Nova Health,Telecommunications,200-500,10531000.0,EMEA,São Paulo,SMB,2024-05-23,www.novahealth.com
+ACC-0068,helix services,n/a,501-1000,409941000.0,North America - West,Toronto,Mid-Market,2023-03-23,www.helixservices.com
+ACC-0069,Nimbus Technologies,Media & Entertainment,51-200,14225000.0,APAC,London,SMB,2022-05-11,www.nimbustechnologies.com
+ACC-0070,Sterling Services,Energy,1-50,3164000.0,North America - East,San Francisco,Mid-Market,19-05-2022,www.sterlingservices.com
+ACC-0071,Onyx Corp,Energy,1-50,1973000.0,Apac,Chicago,Mid-Market,2024-06-19,www.onyxcorp.com
+ACC-0072,Stratos Innovations,Non-Profit,501-1000,239704000.0,North America - East,Toronto,Enterprise,07-07-2023,www.stratosinnovations.com
+ACC-0073,Pinnacle Digital,n/a,51-200,16062000.0,North America - East,New York,SMB,2022-07-24,www.pinnacledigital.com
+ACC-0074,  Nova AI  ,Financial Services,51-200,10524000.0,North America - East,Austin,SMB,2023-04-22,www.novaai.com
+ACC-0075,Zenith Health,Unknown,51-200,12930000.0,North America - East,London,SMB,2022-04-21,www.zenithhealth.com
+ACC-0076,Cobalt Technologies,Professional Services,5000+,6934799000.0,APAC,Berlin,SMB,2022-07-23,www.cobalttechnologies.com
+ACC-0077,Summit Cloud,Media & Entertainment,501-1000,159282000.0,EMEA,Austin,SMB,2024-03-26,www.summitcloud.com
+ACC-0078,Iron Energy,Real Estate,1-50,2428000.0,EMEA,San Francisco,Mid-Market,2022-12-16,www.ironenergy.com
+ACC-0079,  Apex Networks  ,Healthcare,1001-5000,980342000.0,EMEA,Toronto,SMB,2023-03-22,www.apexnetworks.com
+ACC-0080,ATLAS LOGISTICS,Media & Entertainment,201 - 500,34307000.0,LATAM,Toronto,Mid-Market,2024-04-25,www.atlaslogistics.com
+ACC-0081,Cortex Dynamics,,1001-5000,702071000.0,APAC,Singapore,SMB,2023-08-07,www.cortexdynamics.com
+ACC-0082,Sterling Capital,Technology,51 - 200,10898000.0,EMEA,London,Mid-Market,2022-12-30,www.sterlingcapital.com
+ACC-0083,Zenith Partners,Professional Services,51-200,14621000.0,EMEA,Sydney,Enterprise,2022-07-15,www.zenithpartners.com
+ACC-0084,Horizon Dynamics,Telecommunications,501-1000,299829000.0,North America - West,Toronto,Mid-Market,2023-05-18,www.horizondynamics.com
+ACC-0085,Flux Energy,Retail,1-50,1497000.0,North America - West,São Paulo,SMB,2023-01-13,www.fluxenergy.com
+ACC-0086,Spark Services,Energy,201-500,99697000.0,LATAM,Chicago,Mid-Market,2023-04-10,www.sparkservices.com
+ACC-0087,Vanguard Enterprises,Healthcare,51-200,14983000.0,Europe/ME/Africa,San Francisco,SMB,2024-02-20,www.vanguardenterprises.com
+ACC-0088,  Atlas Labs  ,Telecommunications,51-200,6977000.0,LATAM,Sydney,Mid-Market,2022-04-13,www.atlaslabs.com
+ACC-0089,Forge Enterprises,Financial Services,51-200,7441000.0,LATAM,London,Mid-Market,25-02-2022,www.forgeenterprises.com
+ACC-0090,Slate Enterprises,Financial Services,501-1000,"$337,041,000",APAC,San Francisco,SMB,2023-08-11,www.slateenterprises.com
+ACC-0091,Titan Global,Education,201-500,26593000.0,North America - East,São Paulo,SMB,2023-05-05,www.titanglobal.com
+ACC-0092,Quantum Media,Telecommunications,1-50,833000.0,NA East,London,Enterprise,2023-07-31,www.quantummedia.com
+ACC-0093,Phoenix Systems,Healthcare,5000+,5801694000.0,APAC,Austin,Mid-Market,2023-09-26,www.phoenixsystems.com
+ACC-0094,  Pulse Health  ,Telecommunications,201-500,91765000.0,EMEA,Austin,SMB,2022-11-09,www.pulsehealth.com
+ACC-0095,Iron AI,Transportation,1-50,"$947,000",North America - West,Singapore,Mid-Market,2022-03-25,www.ironai.com
+ACC-0096,prime dynamics,Healthcare,51-200,4818000.0,APAC,Toronto,SMB,2023-04-27,www.primedynamics.com
+ACC-0097,Titan Solutions,Transportation,51-200,7089000.0,APAC,San Francisco,SMB,2022-09-28,www.titansolutions.com
+ACC-0098,COBALT CAPITAL,Manufacturing,1001-5000,965250000.0,LATAM,Singapore,Mid-Market,2022-09-30,www.cobaltcapital.com
+ACC-0099,Stellar Systems,,1-50,1884000.0,LATAM,São Paulo,Mid-Market,2023-04-25,www.stellarsystems.com
+ACC-0100,Phoenix Engineering,Retail,201-500,55042000.0,APAC,Toronto,Enterprise,2022-02-10,www.phoenixengineering.com
+ACC-0101,PRISM LOGISTICS,Retail,51-200,2466000.0,North America - West,Austin,Mid-Market,2022-01-22,www.prismlogistics.com
+ACC-0102,Vanguard Cloud,Government,1-50,1288000.0,Latam,Toronto,SMB,2022-07-05,www.vanguardcloud.com
+ACC-0103,Cobalt Networks,Telecommunications,201-500,97215000.0,APAC,Chicago,Mid-Market,2022-11-25,www.cobaltnetworks.com
+ACC-0104,Catalyst Corp,Transportation,51-200,10918000.0,APAC,Sydney,Enterprise,2022-04-01,www.catalystcorp.com
+ACC-0105,Cortex Innovations,Government,51-200,9275000.0,LATAM,New York,SMB,2023-07-10,www.cortexinnovations.com
+ACC-0106,Onyx Networks,Real Estate,1-50,"$2,128,000",APAC,Toronto,SMB,2022-07-28,www.onyxnetworks.com
+ACC-0107,Vanguard Services,Retail,1-50,2472000.0,Asia Pacific,San Francisco,Enterprise,2023-10-08,www.vanguardservices.com
+ACC-0108,Amber Energy,N/A,51-200,7594000.0,North America - East,Sydney,Mid-Market,2022-08-19,www.amberenergy.com
+ACC-0109,Quantum Consulting,Media & Entertainment,5000+,8405360000.0,Asia-Pacific,São Paulo,Mid-Market,2022-10-07,www.quantumconsulting.com
+ACC-0110,Helix Media,Telecommunications,201-500,31936000.0,LATAM,London,Mid-Market,2023-09-06,www.helixmedia.com
+ACC-0111,Ridge Logistics,Non-Profit,1001-5000,325658000.0,APAC,Chicago,SMB,2023-06-04,www.ridgelogistics.com
+ACC-0112,Vanguard Media,Transportation,1-50,1844000.0,LATAM,Austin,SMB,2023-05-17,www.vanguardmedia.com
+ACC-0113,Stellar Consulting,Education,201-500,"$39,920,000",LATAM,Berlin,Mid-Market,2022-11-26,www.stellarconsulting.com
+ACC-0114,Forge Engineering,Energy,51-200,6204000.0,APAC,New York,Mid-Market,04/30/2023,www.forgeengineering.com
+ACC-0115,stratos analytics,Government,"5,000+",8297102000.0,North America - West,Toronto,SMB,2022-05-10,www.stratosanalytics.com
+ACC-0116,Ridge Cloud,Healthcare,51-200,17735000.0,APAC,San Francisco,Mid-Market,2023-04-13,www.ridgecloud.com
+ACC-0117,Apex Logistics,Non-Profit,1-50,3447000.0,North America - West,San Francisco,Mid-Market,2022-09-29,www.apexlogistics.com
+ACC-0118,Vector Ventures,Education,1-50,4336000.0,LATAM,Berlin,SMB,2023-10-04,www.vectorventures.com
+ACC-0119,Nimbus Services,Healthcare,1-50,1556000.0,EMEA,Singapore,SMB,2023-03-21,www.nimbusservices.com
+ACC-0120,Catalyst Health,Non-Profit,201-500,19046000.0,North America - West,São Paulo,SMB,2022-02-17,www.catalysthealth.com
+ACC-0008,LUMINA CORP,,51-200,14063000.0,North America - East,Austin,Mid-Market,2023-07-01,www.luminacorp.com
+ACC-0094,PULSE HEALTH,Telecommunications,201-500,91765000.0,EMEA,Austin,SMB,2022-11-09,www.pulsehealth.com
+ACC-0026,CIPHER NETWORKS,Non-Profit,201-500,75617000.0,North America - East,New York,Mid-Market,2022-12-14,www.ciphernetworks.com

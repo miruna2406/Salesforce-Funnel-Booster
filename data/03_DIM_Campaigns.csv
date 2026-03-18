@@ -1,0 +1,31 @@
+CampaignID,Campaign_Name,Type,Channel,Start_Date,End_Date,Budget_USD,Status,Target_Leads
+CMP-001,Q1 Product Launch Webinar,Email Nurture,Digital,2024-05-18,2024-07-05,20000,Completed,192
+CMP-002,Spring Email Nurture Series,Webinar,Digital,2024-06-03,2024-07-08,100000,Active,256
+CMP-003,Google Ads - Enterprise,Paid Social,Paid,2023-03-22,2023-05-26,75000,Planned,279
+CMP-004,LinkedIn ABM Campaign,Email Nurture,Digital,2024-05-25,2024-07-28,30000,Completed,304
+CMP-005,Gartner Summit 2023,Webinar,Digital,2023-04-16,2023-06-13,"$50,000",COMPLETED,331
+CMP-006,State of Cloud Report 2023,Webinar,digital,2023-04-04,2023-06-27,"$25,000",Planned,337
+CMP-007,Partner Referral Q1,Paid Social,Paid,2024-11-01,2025-01-05,30000,Completed,77
+CMP-008,Direct Mail - C-Suite,Paid Social,Paid,2024-04-10,2024-05-29,100000,ACTIVE,357
+CMP-009,SEO Content Hub,Direct Mail,Direct,2024-11-03,2024-12-26,75000,Done,438
+CMP-010,AWS Re:Invent Booth,Paid Social,Paid,2023-01-03,2023-02-22,30000,Planned,459
+CMP-011,Q2 Feature Release Webinar,Trade Show,Events,2024-07-14,2024-09-25,30000,Active,73
+CMP-012,Summer Lead Gen Blast,Paid Search,Paid,2024-05-19,2024-06-12,"$50,000",Completed,362
+CMP-013,Facebook Retargeting,Paid Social,Paid,2023-07-12,2023-08-03,50000,Completed,472
+CMP-014,Industry Report Download,Paid Social,Paid,2023-12-13,2024-01-02,50000,Completed,374
+CMP-015,SaaStr Annual 2023,Partner Event,Partner,2023-05-07,2023-07-10,75000,Active,308
+CMP-016,Customer Success Stories,Paid Search,Paid,2024-05-25,2024-06-01,100000,Active,333
+CMP-017,Channel Partner Push,Referral Program,Partner,2024-08-22,2024-10-29,100000,Active,140
+CMP-018,Holiday Direct Mail,Partner Event,Partner,2023-06-27,2023-07-20,10000,Completed,357
+CMP-019,Technical Blog Series,Partner Event,Partner,2023-11-26,2024-02-05,50000,Completed,361
+CMP-020,Q3 Demand Gen Webinar,Paid Social,Paid,2023-10-08,2023-12-04,30000,Planned,281
+CMP-021,LinkedIn InMail Campaign,Paid Search,Paid,2023-05-22,2023-07-20,100000,Completed,409
+CMP-022,Google Display Network,Organic Search,Organic,2023-11-18,2024-02-03,20000,Completed,369
+CMP-023,Dreamforce 2023 Booth,Trade Show,Events,2023-12-20,2024-01-12,15000,Active,405
+CMP-024,ROI Calculator Launch,Content Syndication,Organic,2023-04-29,2023-06-20,100000,Completed,342
+CMP-025,Referral Bonus Program,Referral Program,Partner,2024-11-21,2025-02-04,25000,Planned,266
+CMP-026,Year-End Email Push,Webinar,Digital,2024-06-19,2024-07-09,5000,Completed,77
+CMP-027,CES 2024 Presence,Webinar,Digital,2023-07-24,2023-09-03,15000,Planned,399
+CMP-028,Q4 Pipeline Accelerator,Trade Show,Events,2023-05-30,2023-06-13,25000,Completed,327
+CMP-029,Analyst Relations Push,Webinar,Digital,2024-01-03,2024-03-07,10000,Active,395
+CMP-030,Product Demo Series,Organic Search,Organic,2023-08-18,2023-11-15,100000,Finished,311
